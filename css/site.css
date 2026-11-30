@@ -41,15 +41,14 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .nav-links a:hover { color: var(--ink); background: var(--surface-2); }
 .nav-links a[aria-current] { color: var(--ink); background: var(--accent-soft); }
-.theme-nav { display: none; }
-@media (min-width: 761px) { .theme-nav { display: inline-block; } }
 .theme-btn {
-  flex: none; font: inherit; font-size: var(--text-xs);
-  color: var(--ink-2); background: transparent;
-  border: 1px solid var(--line-strong); border-radius: 999px;
-  padding: 0.2rem 0.7rem; cursor: pointer; 
+  flex: none; width: 28px; height: 28px; padding: 0; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  color: var(--ink-2); background: var(--surface);
+  border: 1px solid var(--line-strong); cursor: pointer;
 }
-.theme-btn:hover { color: var(--ink); background: var(--surface-2); }
+.theme-btn:hover { background: var(--surface-2); }
+.theme-btn svg { display: block; }
 
 /* Hero */
 .hero { padding: 3.5rem 0 2.5rem; border-bottom: 1px solid var(--line); }
@@ -164,7 +163,8 @@ main > .sec:last-child { padding-bottom: 4rem; }
 .notfound { padding: 4rem var(--gutter); }
 
 @media (pointer: coarse) {
-  .btn, .nav-links a, .theme-btn, .copy-btn, .brand { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .theme-btn { width: 44px; height: 44px; }
+  .btn, .nav-links a, .copy-btn, .brand { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
   .brand { justify-content: flex-start; }
   .authors a { display: inline-block; padding: 0.6rem 0; }
   .nav-inner { height: 3.25rem; }
