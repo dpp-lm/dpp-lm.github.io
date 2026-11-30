@@ -68,37 +68,29 @@ test('temperature slider mapping round-trips over the stated ranges', () => {
   for (const m of ['sample', 'map']) assert.ok(Math.abs(posFromT(m, tFromPos(m, 0.37)) - 0.37) < 1e-12);
 });
 
-import { project2, distinctDots } from '../js/w-samples-lib.js';
-test('2-D projection of a rank-2 Gram matrix reproduces 2 - 2 G_ij', () => {
-  const N = 30, ang = Array.from({ length: N }, (_, i) => 0.37 * i + 0.1 * Math.sin(i));
-  const G = new Float64Array(N * N);
-  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) G[i * N + j] = Math.cos(ang[i] - ang[j]);
-  const { x, y } = project2(G, N);
-  let worst = 0;
-  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
-    const d2 = (x[i] - x[j]) ** 2 + (y[i] - y[j]) ** 2;
-    worst = Math.max(worst, Math.abs(d2 - (2 - 2 * G[i * N + j])));
-  }
-  assert.ok(worst < 1e-6, 'worst error ' + worst);
+import { ideaSegments, ideaColors } from '../js/w-samples-lib.js';
+test('ideaSegments marks every occurrence, keeps the text, is case-sensitive', () => {
+  const text = 'A photo album, a Photo album and another photo album.';
+  const segs = ideaSegments(text, [['photo album', 'pa']]);
+  assert.equal(segs.map((s) => s.t).join(''), text);
+  assert.deepEqual(segs.filter((s) => s.idea).map((s) => s.t), ['photo album', 'photo album']);
+  const none = ideaSegments('Nothing here', [['plant', 'pl']]);
+  assert.deepEqual(none, [{ t: 'Nothing here', idea: null }]);
+  assert.deepEqual(ideaSegments('x', []), [{ t: 'x', idea: null }]);
 });
-test('pool projection is computed once and identical strings share a dot', () => {
-  assert.equal(pool.proj.x.length, pool.N);
-  const dots = distinctDots(pool.texts);
-  assert.equal(dots.reduce((a, d) => a + d.count, 0), pool.N);
-  assert.ok(dots.length <= pool.N);
+test('ideaSegments resolves overlaps left to right, longer phrase first', () => {
+  const segs = ideaSegments('a photo album b', [['photo', 'p'], ['photo album', 'pa'], ['album b', 'ab']]);
+  assert.deepEqual(segs.filter((s) => s.idea).map((s) => [s.t, s.idea]), [['photo album', 'pa']]);
+  assert.equal(segs.map((s) => s.t).join(''), 'a photo album b');
 });
-
-import { repeatedWords, markSegments } from '../js/w-samples-lib.js';
-test('repeatedWords needs ceil(K/2)+1 answers, ignores case, punctuation, stop words, prompt words', () => {
-  const t = ['A big, Red ball.', 'the red BALL of joy', 'Red ball! big', 'blue kite', 'green kite'];
-  assert.deepEqual([...repeatedWords(t)].sort(), []);          // K=5 needs 4
-  const t3 = ['Red ball, big', 'the RED ball', 'a red ball of joy'];   // K=3 needs 3
-  assert.deepEqual([...repeatedWords(t3)].sort(), ['ball', 'red']);
-  assert.deepEqual([...repeatedWords(t3, 'Pick a ball')].sort(), ['red']);
-  assert.deepEqual([...repeatedWords(['the cat', 'the dog', 'the cow'])], []);
-});
-test('markSegments splits around marked words and keeps the text', () => {
-  const segs = markSegments('A red, RED ball.', new Set(['red']));
-  assert.equal(segs.map((s) => s.t).join(''), 'A red, RED ball.');
-  assert.deepEqual(segs.filter((s) => s.mark).map((s) => s.t), ['red', 'RED']);
+test('ideaColors ranks ideas by answer count, ties by first appearance (A before B), top 8 only', () => {
+  const sp = { a1: [['x', 'red'], ['y', 'big']], a2: [['y', 'big']], b1: [['k', 'kite'], ['x', 'red']], b2: [['y', 'big']], a3: [['b', 'ball'], ['b2', 'ball']] };
+  const m = ideaColors(['a1', 'a2', 'a3'], ['b1', 'b2'], (t) => sp[t]);
+  // big 3, red 2, ball 1 (A3) before kite 1 (B1)
+  assert.deepEqual([...m], [['big', 1], ['red', 2], ['ball', 3], ['kite', 4]]);
+  assert.deepEqual([...ideaColors(['a1', 'a1'], [], (t) => sp[t])], [['red', 1], ['big', 2]]);   // duplicate counts each time; tie by appearance
+  const ids = Array.from({ length: 9 }, (_, i) => 'i' + i);
+  const c = ideaColors(['t'], [], () => ids.map((id) => ['p', id]));
+  assert.deepEqual(ids.map((id) => c.get(id)), [1, 2, 3, 4, 5, 6, 7, 8, undefined]);
+  assert.equal(ideaColors([], [], () => []).size, 0);
 });

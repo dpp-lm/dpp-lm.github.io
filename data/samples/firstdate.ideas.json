@@ -1,0 +1,3211 @@
+{
+ "prompt": "Suggest an idea for a first date, in one sentence.",
+ "ideas": [
+  {
+   "id": "picnic",
+   "name": "Picnic"
+  },
+  {
+   "id": "walk",
+   "name": "Walk"
+  },
+  {
+   "id": "playlist",
+   "name": "Playlist or music"
+  },
+  {
+   "id": "food",
+   "name": "Sandwiches and snacks"
+  },
+  {
+   "id": "games",
+   "name": "Games"
+  },
+  {
+   "id": "nature-garden",
+   "name": "Gardens or nature reserve"
+  },
+  {
+   "id": "frisbee",
+   "name": "Frisbee"
+  },
+  {
+   "id": "coffee-cafe",
+   "name": "Coffee or café"
+  },
+  {
+   "id": "sweets",
+   "name": "Ice cream or dessert"
+  },
+  {
+   "id": "bike-ride",
+   "name": "Bike ride"
+  },
+  {
+   "id": "waterside",
+   "name": "Lake or waterside"
+  },
+  {
+   "id": "books",
+   "name": "Books"
+  },
+  {
+   "id": "wine",
+   "name": "Wine"
+  },
+  {
+   "id": "art-museum",
+   "name": "Art gallery or museum"
+  },
+  {
+   "id": "view",
+   "name": "View, rooftop or hilltop"
+  },
+  {
+   "id": "hunt",
+   "name": "Scavenger or treasure hunt"
+  },
+  {
+   "id": "hike",
+   "name": "Hike"
+  },
+  {
+   "id": "live-music",
+   "name": "Live music"
+  },
+  {
+   "id": "sunset",
+   "name": "Sunset or sunrise"
+  },
+  {
+   "id": "bookstore",
+   "name": "Bookstore"
+  },
+  {
+   "id": "stargazing",
+   "name": "Stargazing"
+  },
+  {
+   "id": "restaurant",
+   "name": "Restaurant dinner"
+  },
+  {
+   "id": "cooking",
+   "name": "Cooking"
+  },
+  {
+   "id": "hot-chocolate",
+   "name": "Hot chocolate"
+  },
+  {
+   "id": "campfire",
+   "name": "Campfire"
+  },
+  {
+   "id": "market",
+   "name": "Market"
+  },
+  {
+   "id": "movie-theater",
+   "name": "Movie or theater"
+  },
+  {
+   "id": "arcade",
+   "name": "Arcade"
+  },
+  {
+   "id": "tasting",
+   "name": "Blindfolded tasting"
+  },
+  {
+   "id": "dance",
+   "name": "Dance party"
+  }
+ ],
+ "spans": {
+  "A first date could be a casual picnic in the park with a board game, some gourmet sandwiches, and a bottle of wine, followed by a walk around the lake to get to know each other better.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "board game",
+    "games"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "wine",
+    "wine"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ]
+  ],
+  "A first date could be a casual picnic in the park with a playlist of each other's favorite songs, allowing for relaxed conversation and shared experiences.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "A first date could be a casual walk through a scenic park followed by a picnic with homemade sandwiches, fresh fruit, and a bottle of sparkling water or wine.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "wine",
+    "wine"
+   ]
+  ],
+  "A first date could be a relaxed picnic in the park with a book to read together, some light snacks, and a game of catch to ease into conversation.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "catch",
+    "games"
+   ]
+  ],
+  "A first date could be a relaxed picnic in the park with a mix of favorite snacks, a bottle of wine, and a fun game like \"Two Truths and a Lie\" to get to know each other.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "wine",
+    "wine"
+   ],
+   [
+    "Two Truths",
+    "games"
+   ]
+  ],
+  "A first date could involve a casual walk through a local park followed by a picnic with homemade sandwiches and drinks, ending with a visit to a nearby art gallery or coffee shop to continue the conversation.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "art gallery",
+    "art-museum"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "A first date could involve a picnic in the park with a mix of classic board games and light conversation, allowing for both fun and meaningful interaction.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "board games",
+    "games"
+   ]
+  ],
+  "A first date could involve a scenic walk through a local park followed by a cozy picnic with homemade sandwiches, fresh fruit, and a bottle of sparkling lemonade.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ]
+  ],
+  "A first date idea: Take a scenic walk or hike and have a picnic with a playlist of each other's favorite songs to share stories and get to know each other.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "hike",
+    "hike"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Enjoy a cozy evening of stargazing and storytelling at a quiet hilltop, followed by a picnic with your favorite foods and a bottle of wine.": [
+   [
+    "stargazing",
+    "stargazing"
+   ],
+   [
+    "hilltop",
+    "view"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "wine",
+    "wine"
+   ]
+  ],
+  "Enjoy a cozy picnic in the park with a picnic basket filled with your favorite snacks, a book to share, and a game of frisbee or chess to keep the conversation light and fun.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "chess",
+    "games"
+   ]
+  ],
+  "Enjoy a cozy picnic in the park with a playlist of each other's favorite songs, followed by a walk around the lake as you share stories and laughter.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ]
+  ],
+  "Go on a scenic bike ride followed by a picnic at a hidden lake where you can roast marshmallows and share stories by the water's edge.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "marshmallows",
+    "campfire"
+   ]
+  ],
+  "How about a casual picnic in the park with a playlist of each other's favorite songs, followed by a walk and a treat from a local dessert spot?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "treat",
+    "sweets"
+   ]
+  ],
+  "How about a casual picnic in the park with a playlist of your favorite songs and a game of trivia to get to know each other better?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "trivia",
+    "games"
+   ]
+  ],
+  "How about a casual picnic in the park with a playlist of your favorite songs, followed by a walk around the lake and some ice cream?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "How about a casual picnic in the park with a playlist of your favorite songs, some good conversation, and a light activity like a short hike or frisbee?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "hike",
+    "hike"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a casual walk through a nearby park followed by a cozy picnic with homemade sandwiches, fresh fruit, and a bottle of sparkling water or tea?": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ]
+  ],
+  "How about a casual walk through the city followed by a cozy picnic at a quiet park, with music, good food, and plenty of conversation?": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "music",
+    "playlist"
+   ]
+  ],
+  "How about a casual walk through the city followed by a picnic at a scenic spot, where you can share a meal, play some games, and get to know each other in a relaxed and fun atmosphere?": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "games",
+    "games"
+   ]
+  ],
+  "How about a cozy dinner at a quiet, local restaurant followed by a walk in the park to talk and get to know each other better?": [
+   [
+    "restaurant",
+    "restaurant"
+   ],
+   [
+    "walk",
+    "walk"
+   ]
+  ],
+  "How about a cozy dinner at a small, locally-owned restaurant followed by a walk through a nearby park to enjoy the evening breeze and get to know each other better?": [
+   [
+    "restaurant",
+    "restaurant"
+   ],
+   [
+    "walk",
+    "walk"
+   ]
+  ],
+  "How about a cozy evening of cooking a simple meal together while sharing stories and laughter over light conversation?": [
+   [
+    "cooking",
+    "cooking"
+   ]
+  ],
+  "How about a cozy evening of stargazing at a local observatory, followed by a quiet walk through a nearby nature reserve under the light of the moon?": [
+   [
+    "stargazing",
+    "stargazing"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ]
+  ],
+  "How about a cozy picnic in the park with a blanket, fresh-baked cookies, and a playlist of your favorite songs to kick off the date with a relaxed and fun vibe?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "cookies",
+    "sweets"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a blanket, some favorite snacks, and a playlist of your favorite songs to share?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a blanket, some finger foods, and a playlist of your favorite songs to kick off the conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "finger foods",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a blanket, some homemade snacks, and a playlist of your favorite songs to kick off the date with a relaxed and personal vibe?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a blanket, some light snacks, and a playlist of your favorite songs to kick off a relaxed and conversation-filled first date?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a blanket, some shared snacks, and a playlist of your favorite songs to spark conversation and connection?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a blanket, some snacks, and a playlist of your favorite songs to kick off a relaxed and fun first date?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a bottle of wine, some finger foods, and a game of charades to keep the conversation light and fun?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "wine",
+    "wine"
+   ],
+   [
+    "finger foods",
+    "food"
+   ],
+   [
+    "charades",
+    "games"
+   ]
+  ],
+  "How about a cozy picnic in the park with a mini treasure hunt leading to your favorite spots, ending with a sunset walk and a shared cup of hot chocolate?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "treasure hunt",
+    "hunt"
+   ],
+   [
+    "sunset",
+    "sunset"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "hot chocolate",
+    "hot-chocolate"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of each other's favorite songs, followed by a walk and ice cream?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of each other's favorite songs, followed by a walk through the city lights?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs and a game of charades to break the ice?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "charades",
+    "games"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, followed by a walk along the waterfront to watch the sunset?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "waterfront",
+    "waterside"
+   ],
+   [
+    "sunset",
+    "sunset"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, followed by a walk and ice cream?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, followed by a walk around the lake and a visit to a cute café for coffee and dessert?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, followed by a walk around the lake and a visit to a quirky local café for dessert?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, followed by a walk through the city lights?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, some delicious snacks, and a fun game to play if the conversation ever needs a spark?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "game",
+    "games"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, some good books, and a game of frisbee to keep things light and fun?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "books",
+    "books"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, some good books, and a shared dessert?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "books",
+    "books"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, some good conversation, and a few indulgent treats to share?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "treats",
+    "sweets"
+   ]
+  ],
+  "How about a cozy picnic in the park with a playlist of your favorite songs, some shared snacks, and a fun game to play if the conversation ever runs dry?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "game",
+    "games"
+   ]
+  ],
+  "How about a cozy picnic in the park with a puzzle game, some light snacks, and a playlist of your favorite songs to spark conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "puzzle",
+    "games"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a cozy picnic in the park with a shared book and a game of chess, followed by a walk and ice cream?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "chess",
+    "games"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "How about a cozy picnic in the park with a spontaneous game of frisbee followed by a stroll through the nearby art museum?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "art museum",
+    "art-museum"
+   ]
+  ],
+  "How about a creative cooking class where you both prepare a meal together, followed by a stroll in a nearby park to chat and relax?": [
+   [
+    "cooking class",
+    "cooking"
+   ],
+   [
+    "stroll",
+    "walk"
+   ]
+  ],
+  "How about a leisurely picnic in the park with a book to share and a game of chess or checkers to play if the mood turns competitive?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "chess",
+    "games"
+   ]
+  ],
+  "How about a leisurely picnic in the park with a game of frisbee and a heartfelt conversation over freshly made sandwiches and iced tea?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ]
+  ],
+  "How about a picnic in a scenic park with a blanket, some favorite snacks, and a playlist of your favorite songs to create a relaxed and enjoyable atmosphere?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a picnic in the park with a book exchange—each person brings a book they’ve loved and a new one they’re excited to read, then you swap and enjoy a leisurely afternoon together?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ]
+  ],
+  "How about a picnic in the park with a custom playlist of songs that remind you of each other, followed by a walk through the botanical gardens?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical gardens",
+    "nature-garden"
+   ]
+  ],
+  "How about a picnic in the park with a game of frisbee and a book swap, so you can share stories and get to know each other over good food and light activity?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "book",
+    "books"
+   ]
+  ],
+  "How about a picnic in the park with a mix of your favorite foods and a spontaneous game of frisbee or chess, followed by a stroll through the botanical gardens?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "chess",
+    "games"
+   ],
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "botanical gardens",
+    "nature-garden"
+   ]
+  ],
+  "How about a picnic in the park with a mix of your favorite foods and a spontaneous game of frisbee or chess?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "chess",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a mystery blindfolded tasting game where you take turns guessing foods based on taste and smell?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "blindfolded tasting",
+    "tasting"
+   ]
+  ],
+  "How about a picnic in the park with a mystery game where each clue leads to a new location, blending fun, discovery, and conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "mystery game",
+    "hunt"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of each other's favorite songs, followed by a spontaneous walk exploring new places?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of each other's favorite songs, followed by a spontaneous walk or game of frisbee?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of each other's favorite songs, followed by a spontaneous walk through the city to explore hidden gems?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of each other's favorite songs, followed by a stroll through the city lights?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "stroll",
+    "walk"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of each other's favorite songs, followed by a walk and a coffee date?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of each other's favorite songs, followed by a walk around the lake and a light dessert?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of each other's favorite songs, followed by a walk around the lake and a shared ice cream?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs and a fun game to play, like two truths and a lie or trivia about each other's interests?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "two truths",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs and a game of 20 questions to get to know each other better?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "20 questions",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs and a game of scavenger hunt to keep things fun and engaging?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "scavenger hunt",
+    "hunt"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs and a game of trivia to get to know each other better?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "trivia",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs and a game of trivia to learn more about each other?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "trivia",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs and a game of trivia to spark conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "trivia",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs and a game of ultimate frisbee?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, followed by a spontaneous walk or bike ride to explore the neighborhood?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "bike ride",
+    "bike-ride"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, followed by a spontaneous walk or game of frisbee?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, followed by a surprise visit to a local art gallery or bookstore?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "art gallery",
+    "art-museum"
+   ],
+   [
+    "bookstore",
+    "bookstore"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, followed by a walk and a cup of coffee at a cozy café?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, followed by a walk and a shared cup of coffee at a cozy café?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, followed by a walk through the city to explore hidden gems and grab ice cream?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, followed by an impromptu dance party under the trees?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "dance party",
+    "dance"
+   ]
+  ],
+  "How about a picnic in the park with a playlist of your favorite songs, some good books, and a game of frisbee or chess to keep the conversation flowing?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "books",
+    "books"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "chess",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a scavenger hunt that leads to a cozy outdoor café for coffee and light dessert?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "scavenger hunt",
+    "hunt"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "How about a picnic in the park with a scavenger hunt that leads to a small surprise at the end?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "scavenger hunt",
+    "hunt"
+   ]
+  ],
+  "How about a picnic in the park with a scavenger hunt that leads to a surprise dessert spot?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "scavenger hunt",
+    "hunt"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "How about a picnic in the park with a shared book to read aloud and a game of charades to keep the conversation light and fun?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "charades",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a shared book to read aloud and a spontaneous game of frisbee or chess?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "chess",
+    "games"
+   ]
+  ],
+  "How about a picnic in the park with a shared playlist of your favorite songs, followed by a stroll through the city to explore each other's interests?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "stroll",
+    "walk"
+   ]
+  ],
+  "How about a picnic in the park with a spontaneous game of frisbee and a visit to a local café for coffee and conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ]
+  ],
+  "How about a picnic in the park with a spontaneous game of frisbee followed by a walk along the lake and a stop at a cozy café for coffee and conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ]
+  ],
+  "How about a picnic in the park with a spontaneous game of frisbee followed by a walk through the botanical gardens?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical gardens",
+    "nature-garden"
+   ]
+  ],
+  "How about a picnic in the park with a spontaneous game of frisbee followed by a walk through the gardens and a coffee at a cozy nearby café?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "gardens",
+    "nature-garden"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "How about a picnic in the park with a surprise playlist of songs that remind you of each other, followed by a walk through the city to explore hidden gems and ice cream shops?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "How about a relaxed evening of stargazing at a local park, followed by a cozy picnic with wine and dark chocolate for a touch of sweetness?": [
+   [
+    "stargazing",
+    "stargazing"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "wine",
+    "wine"
+   ],
+   [
+    "dark chocolate",
+    "sweets"
+   ]
+  ],
+  "How about a relaxed picnic in the park with a beginner's cooking class where you both learn to make a simple dish together?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "cooking class",
+    "cooking"
+   ]
+  ],
+  "How about a relaxed picnic in the park with a playlist of your favorite songs, some good books, and a game of frisbee to keep things light and fun?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "books",
+    "books"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a scenic bike ride followed by a picnic at a local park with a playlist of each other's favorite songs?": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a scenic bike ride followed by a picnic at a local park with a view, then trying out a fun interactive exhibition or pop-up art installation in the city?": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "view",
+    "view"
+   ],
+   [
+    "exhibition",
+    "art-museum"
+   ]
+  ],
+  "How about a scenic bike ride followed by a picnic at a local park, where you can enjoy light refreshments and get to know each other in a relaxed, outdoor setting?": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "refreshments",
+    "food"
+   ]
+  ],
+  "How about a scenic bike ride followed by a picnic at a local park, where you can enjoy some light conversation and get to know each other in a relaxed, outdoor setting?": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ]
+  ],
+  "How about a scenic bike ride followed by a picnic at a quiet lake, where you can enjoy light conversation, shared music, and the peaceful surroundings.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "lake",
+    "waterside"
+   ],
+   [
+    "music",
+    "playlist"
+   ]
+  ],
+  "How about a scenic bike ride followed by a picnic at a quiet lakeside spot, where you can enjoy light conversation, shared music, and the beauty of nature together?": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "lakeside",
+    "waterside"
+   ],
+   [
+    "music",
+    "playlist"
+   ]
+  ],
+  "How about a scenic hike followed by a picnic with a view, where you can chat, laugh, and get to know each other in a relaxed and beautiful setting?": [
+   [
+    "hike",
+    "hike"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "view",
+    "view"
+   ]
+  ],
+  "How about a scenic picnic in the park followed by a leisurely bike ride along the river trail?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "river",
+    "waterside"
+   ]
+  ],
+  "How about a scenic picnic in the park followed by a leisurely walk and a visit to a local café for coffee and conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ]
+  ],
+  "How about a scenic picnic in the park followed by a spontaneous bike ride or stroll through the city streets?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "stroll",
+    "walk"
+   ]
+  ],
+  "How about a scenic picnic in the park followed by a spontaneous game of frisbee or a leisurely bike ride through the trails?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "bike ride",
+    "bike-ride"
+   ]
+  ],
+  "How about a scenic picnic in the park followed by a spontaneous visit to a nearby art gallery or bookstore?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "art gallery",
+    "art-museum"
+   ],
+   [
+    "bookstore",
+    "bookstore"
+   ]
+  ],
+  "How about a scenic picnic in the park followed by a spontaneous walk through the city to explore hidden gems and share laughs?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "walk",
+    "walk"
+   ]
+  ],
+  "How about a scenic picnic in the park with a mix of gourmet sandwiches, fresh fruit, and a bottle of sparkling wine, followed by a leisurely walk and a visit to a nearby art gallery or bookstore?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "wine",
+    "wine"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "art gallery",
+    "art-museum"
+   ],
+   [
+    "bookstore",
+    "bookstore"
+   ]
+  ],
+  "How about a scenic picnic in the park with a mix of your favorite foods and a playlist of songs that tell the story of your interests and personalities?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "How about a scenic picnic in the park with a mix of your favorite foods and some light conversation over a game of frisbee?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a scenic picnic in the park with a playlist of each other's favorite songs, followed by a spontaneous hike or a visit to a nearby museum?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "hike",
+    "hike"
+   ],
+   [
+    "museum",
+    "art-museum"
+   ]
+  ],
+  "How about a scenic picnic in the park with a playlist of your favorite songs and a game of \"Two Truths and a Lie\" to get to know each other?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "Two Truths",
+    "games"
+   ]
+  ],
+  "How about a scenic picnic in the park with a playlist of your favorite songs and a game of trivia to spark conversation?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "trivia",
+    "games"
+   ]
+  ],
+  "How about a scenic picnic in the park with a playlist of your favorite songs and a game of ultimate frisbee to keep things lively and fun?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a scenic picnic in the park with a playlist of your favorite songs, followed by a spontaneous walk or game of frisbee?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "How about a scenic picnic in the park with a small board game and some light conversation to keep it fun and relaxed?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "board game",
+    "games"
+   ]
+  ],
+  "How about a scenic picnic in the park with a thoughtful mix of your favorite foods and some light conversation over a game of frisbee or a walk along the lake?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "lake",
+    "waterside"
+   ]
+  ],
+  "How about a stroll through a local farmers' market followed by a picnic with handmade sandwiches and fresh seasonal fruit, ending with a spontaneous mini-games session at a nearby park?": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "market",
+    "market"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "mini-games",
+    "games"
+   ]
+  ],
+  "Take a leisurely stroll through a local art museum or gallery, followed by a cozy picnic on a nearby rooftop with live music in the background.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "art museum",
+    "art-museum"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "rooftop",
+    "view"
+   ],
+   [
+    "live music",
+    "live-music"
+   ]
+  ],
+  "Take a leisurely stroll through a local park or botanical garden, enjoy a picnic with homemade sandwiches and fresh fruit, and then share a cup of coffee or tea while getting to know each other.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "Take a leisurely stroll through a local park or botanical garden, grab a picnic basket with light snacks and homemade treats, and enjoy a relaxed conversation while soaking in the natural scenery.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "treats",
+    "sweets"
+   ]
+  ],
+  "Take a leisurely stroll through a local park or botanical garden, grab a picnic blanket, and enjoy a casual picnic with conversation, light snacks, and maybe a playlist of your favorite songs.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Take a leisurely stroll through a local park or botanical garden, grab a picnic lunch, and share a book or a podcast together as you relax and get to know each other.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ]
+  ],
+  "Take a leisurely stroll through a scenic city park, grab a bite to eat from a food truck, and share a spontaneous game of trivia or storytelling to spark conversation.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "food truck",
+    "food"
+   ],
+   [
+    "trivia",
+    "games"
+   ]
+  ],
+  "Take a leisurely stroll through a scenic park or botanical garden, grab a picnic basket with your favorite snacks, and enjoy a relaxed conversation while soaking in the natural beauty around you.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ]
+  ],
+  "Take a leisurely walk through a local park or botanical garden, grab a picnic blanket, and enjoy a cozy picnic with light refreshments and meaningful conversation.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "refreshments",
+    "food"
+   ]
+  ],
+  "Take a leisurely walk through a local park or nature reserve, grab a picnic blanket, and enjoy a light lunch while sharing stories and getting to know each other in a relaxed, scenic setting.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ]
+  ],
+  "Take a leisurely walk through a nearby park or botanical garden, grab a picnic blanket, and enjoy a light meal while sharing stories and laughter.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ]
+  ],
+  "Take a leisurely walk through a nearby park or botanical garden, grab a picnic lunch, and share a spontaneous game of trivia or storytelling as you explore the surroundings.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "trivia",
+    "games"
+   ]
+  ],
+  "Take a leisurely walk through a nearby park, grab a picnic blanket, and enjoy a casual picnic with a playlist of your favorite songs to set a relaxed and friendly tone.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Take a leisurely walk through a scenic park, grab a picnic blanket, and enjoy a handmade lunch while sharing stories and laughter.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ]
+  ],
+  "Take a scenic bike ride followed by a picnic at a quiet lake or park, where you can enjoy light conversation, shared interests, and the beauty of the surroundings.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "lake",
+    "waterside"
+   ]
+  ],
+  "Take a scenic bike ride followed by a picnic at a quiet lake, where you can share stories and enjoy each other's company in a relaxed, beautiful setting.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "lake",
+    "waterside"
+   ]
+  ],
+  "Take a scenic bike ride followed by a picnic at a quiet lakeside spot, where you can enjoy light conversation, shared snacks, and the peaceful surroundings.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "lakeside",
+    "waterside"
+   ],
+   [
+    "snacks",
+    "food"
+   ]
+  ],
+  "Take a scenic bike ride through the city followed by a picnic at a peaceful park with your favorite snacks and a game of frisbee.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "Take a scenic bike ride through the city followed by a picnic at a quiet park with freshly made sandwiches, fruit, and a bottle of wine.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "wine",
+    "wine"
+   ]
+  ],
+  "Take a scenic bike ride through the city followed by a picnic at a quiet park with your favorite snacks and a playlist of songs that mean something to both of you.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Take a scenic hike followed by a picnic with a view, then enjoy live music or a cozy café to keep the conversation flowing.": [
+   [
+    "hike",
+    "hike"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "view",
+    "view"
+   ],
+   [
+    "live music",
+    "live-music"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ]
+  ],
+  "Take a scenic hike followed by a picnic with a view, then share a hot chocolate while stargazing.": [
+   [
+    "hike",
+    "hike"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "view",
+    "view"
+   ],
+   [
+    "hot chocolate",
+    "hot-chocolate"
+   ],
+   [
+    "stargazing",
+    "stargazing"
+   ]
+  ],
+  "Take a scenic picnic in the park, complete with a playlist of your favorite songs and a light dessert selection, to share a relaxed and personal experience.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "Take a scenic walk through a local nature reserve or park, then share a picnic with homemade sandwiches and fresh fruit while enjoying the surroundings and light conversation.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ]
+  ],
+  "Take a scenic walk through a local nature reserve, then enjoy a picnic with homemade sandwiches and fresh fruit, followed by a cozy conversation over hot cocoa by a campfire.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "hot cocoa",
+    "hot-chocolate"
+   ],
+   [
+    "campfire",
+    "campfire"
+   ]
+  ],
+  "Take a scenic walk through a local park or botanical garden, then grab a cozy coffee or dessert at a nearby café to chat and get to know each other.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "Take a scenic walk through a local park or botanical garden, then grab a cozy coffee or picnic blanket to enjoy light conversation and each other's company.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ]
+  ],
+  "Take a scenic walk through a local park or botanical garden, then grab a picnic lunch or coffee at a cozy café nearby.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "Take a scenic walk through a local park or botanical garden, then grab coffee or dessert at a cozy café nearby.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "botanical garden",
+    "nature-garden"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, bringing along a picnic with your favorite snacks and a playlist of music you both love.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then grab a cozy bite to eat at a cozy café with a view.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "view",
+    "view"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then grab a cozy coffee or picnic with a book you both can enjoy.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "book",
+    "books"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then grab a picnic lunch at a cozy café with a view.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "view",
+    "view"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then grab a picnic lunch at a cozy spot with a view, followed by a nostalgic trip to a vintage arcade or indie bookstore.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "view",
+    "view"
+   ],
+   [
+    "arcade",
+    "arcade"
+   ],
+   [
+    "bookstore",
+    "bookstore"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then grab a picnic lunch or a cozy café nearby to talk and get to know each other.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then grab coffee or a light meal at a cozy café nearby.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then have a picnic with homemade sandwiches, fresh fruit, and a bottle of wine or sparkling water, followed by a spontaneous game of frisbee or a quiet conversation under a tree.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "wine",
+    "wine"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then share a picnic with homemade sandwiches, fruit, and your favorite drink while chatting and getting to know each other.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then share a picnic with homemade snacks and a bottle of wine as you chat and get to know each other.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "wine",
+    "wine"
+   ]
+  ],
+  "Take a scenic walk through a local park or nature reserve, then share a picnic with homemade treats and light conversation.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "treats",
+    "sweets"
+   ]
+  ],
+  "Take a scenic walk through a local park with a picnic blanket and a basket filled with your favorite snacks, followed by a cozy coffee or dessert at a nearby café.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "Take a scenic walk through a local park, enjoy a picnic with homemade sandwiches and fresh fruit, and end the day with a visit to a nearby ice cream shop to share a sweet treat.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "Take a scenic walk through a local park, grab fresh coffee or pastries from a nearby café, and share a picnic blanket with light conversation and laughter.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ],
+   [
+    "pastries",
+    "sweets"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ]
+  ],
+  "Take a scenic walk through a nearby nature reserve or park, followed by a picnic with homemade sandwiches, fresh fruit, and your favorite beverage.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ]
+  ],
+  "Take a scenic walk through a nearby nature reserve, then share a picnic with a playlist of your favorite songs, creating a relaxed and personal atmosphere.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Take a scenic walk through a nearby park or nature reserve, grab a picnic lunch, and share a playlist of your favorite songs to discover each other's tastes.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "nature reserve",
+    "nature-garden"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Take a scenic walk through the city at sunrise, then grab a cozy breakfast at a local café with live music.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "sunrise",
+    "sunset"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "live music",
+    "live-music"
+   ]
+  ],
+  "Take a scenic walk through the city at sunset, grab a picnic dinner from a local gourmet food truck, and end the evening with a spontaneous visit to an art exhibit or indie movie screening.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "sunset",
+    "sunset"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "food truck",
+    "food"
+   ],
+   [
+    "art exhibit",
+    "art-museum"
+   ],
+   [
+    "movie screening",
+    "movie-theater"
+   ]
+  ],
+  "Take a scenic walk through the city at sunset, stopping at a cozy café for a cup of coffee and light conversation.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "sunset",
+    "sunset"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ]
+  ],
+  "Take a scenic walk through the city followed by a cozy dinner at a charming, locally-owned restaurant where you can share stories and get to know each other better.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "restaurant",
+    "restaurant"
+   ]
+  ],
+  "Take a scenic walk through the city followed by a cozy picnic with a bottle of wine and some light conversation.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "wine",
+    "wine"
+   ]
+  ],
+  "Take a scenic walk through the city followed by a cozy picnic with live acoustic music and a bottle of wine.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "live acoustic music",
+    "live-music"
+   ],
+   [
+    "wine",
+    "wine"
+   ]
+  ],
+  "Take a scenic walk through the city followed by a cozy picnic with live music in the park.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "live music",
+    "live-music"
+   ]
+  ],
+  "Take a scenic walk through the city, stop at a cozy café for coffee and light conversation, and end with a spontaneous visit to a local art exhibit or museum.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "art exhibit",
+    "art-museum"
+   ]
+  ],
+  "Take a scenic walk through the city, stopping at a cozy café for coffee and light bites, and ending the evening with a spontaneous visit to a local art gallery or a small concert if the mood strikes.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "light bites",
+    "food"
+   ],
+   [
+    "art gallery",
+    "art-museum"
+   ],
+   [
+    "concert",
+    "live-music"
+   ]
+  ],
+  "Take a scenic walk through the city, stopping at a cozy café for coffee and light bites, and then end the evening with a spontaneous visit to an art gallery or a small local theater show.": [
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "light bites",
+    "food"
+   ],
+   [
+    "art gallery",
+    "art-museum"
+   ],
+   [
+    "theater show",
+    "movie-theater"
+   ]
+  ],
+  "Take a stroll through a local market or farmers' market, enjoy fresh food samples, and share a spontaneous picnic on a nearby bench while getting to know each other.": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "market",
+    "market"
+   ],
+   [
+    "food samples",
+    "food"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ]
+  ],
+  "Try a casual picnic in the park with a playlist of each other's favorite songs, so you can share music and conversation in a relaxed setting.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ]
+  ],
+  "Try a cozy picnic in the park with a playlist of each other's favorite songs, followed by a scenic walk and a heartfelt conversation over coffee.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "coffee",
+    "coffee-cafe"
+   ]
+  ],
+  "Try a cozy picnic in the park with a playlist of each other's favorite songs, followed by a walk and ice cream.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "Try a cozy picnic in the park with a puzzle or board game to play, followed by a walk and ice cream.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "puzzle",
+    "games"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "ice cream",
+    "sweets"
+   ]
+  ],
+  "Try a picnic in the park with a mini outdoor game, like frisbee or badminton, followed by a leisurely walk and a stop at a cute café for coffee and dessert.": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ],
+   [
+    "dessert",
+    "sweets"
+   ]
+  ],
+  "Why not enjoy a relaxed and engaging first date with a creative twist by taking a scenic bike ride through a nearby park followed by a picnic with handmade sandwiches and fresh fruit, allowing you to connect in a casual and enjoyable setting.": [
+   [
+    "bike ride",
+    "bike-ride"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "sandwiches",
+    "food"
+   ]
+  ],
+  "Why not take a leisurely stroll through a nearby park, grab a picnic basket with your favorite snacks, and enjoy a quiet afternoon of conversation and light activities like tossing a frisbee or feeding the ducks?": [
+   [
+    "stroll",
+    "walk"
+   ],
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "snacks",
+    "food"
+   ],
+   [
+    "frisbee",
+    "frisbee"
+   ]
+  ],
+  "Why not try a cozy picnic in the park with a playlist of each other's favorite songs, followed by a walk or a visit to a local café?": [
+   [
+    "picnic",
+    "picnic"
+   ],
+   [
+    "playlist",
+    "playlist"
+   ],
+   [
+    "walk",
+    "walk"
+   ],
+   [
+    "café",
+    "coffee-cafe"
+   ]
+  ]
+ }
+}

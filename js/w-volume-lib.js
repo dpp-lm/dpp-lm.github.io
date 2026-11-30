@@ -11,7 +11,8 @@ export const length = (p, T) => Math.pow(p, 1 / (2 * T));
 /** sin^2 of the angle between two items, computed from the cross product of their unit embeddings. */
 export function sin2(a, b) {
   const cross = Math.cos(a.angle * RAD) * Math.sin(b.angle * RAD) - Math.sin(a.angle * RAD) * Math.cos(b.angle * RAD);
-  return cross * cross;
+  const c2 = cross * cross;
+  return c2 < 1e-12 ? 0 : c2; // opposite or equal directions: drop rounding noise (angle within about 1e-6 rad of 0 or 180 degrees)
 }
 
 /** det(L_S) for S = {a, b} = kappa(a) kappa(b) sin^2(angle). */
@@ -56,167 +57,191 @@ export function topPair(items, T) {
   return rows[0];
 }
 
-/** The pair whose arrows are farthest apart in direction (largest angle between them). */
-export function mostDifferentPair(items) {
-  let best = null;
+/** Angle between two directions in degrees, folded into [0, 180]: min(d, 360 - d) with d = |a - b| mod 360. */
+export function foldAngle(a, b) {
+  const d = (((Math.abs(a - b) % 360) + 360) % 360);
+  return Math.min(d, 360 - d);
+}
+
+/**
+ * The pair with the largest diversity term, sin^2 of the angle between the arrows. Past 90 degrees the area shrinks
+ * again, so the pair that is farthest apart on screen is not the one with the largest diversity term. Pairs whose
+ * sin^2 differ by less than 1e-9 are tied and go to the lower index pair (lower i, then lower j), so floating point
+ * does not decide between pairs at the same angle. Returns { i, j, angle } with the folded angle in degrees.
+ */
+export function mostDiversePair(items) {
+  let best = null, bestS = -1;
   for (const [i, j] of pairs(items.length)) {
-    const d = Math.abs(items[i].angle - items[j].angle);
-    if (!best || d > best.angle) best = { i, j, angle: d };
+    const v = sin2(items[i], items[j]);
+    if (v > bestS + 1e-9) { bestS = v; best = { i, j, angle: foldAngle(items[i].angle, items[j].angle) }; }
   }
   return best;
 }
 
-// ---- plot geometry shared by the volume and hero widgets (pure; y axis points up in "unit" coordinates)
+// ---- label placement in the full plane (pure; pixel coordinates with y pointing down)
 
-const LABEL_GAP = 10;
+const HANDLE_R = 6.5;
+const HARD = 1e4;
+const DIRS = 12; // candidate directions every 30 degrees
+const GAPS = [6, 18, 34, 56, 80]; // 34 and up are fallbacks when the two near rings are blocked (leader lines are drawn)
+const STAY = 8; // cost bonus for keeping the previous slot
 
-/**
- * Choose a pixel scale s and origin (ox, oy) so that the origin, every tip, the far corner a + b of every
- * listed pair, and every label stay inside a W x H frame. The longest arrow is at most frac * W long.
- * labelW[i] is the label width in px. Returns { s, ox, oy }.
- */
-export function fitView({ items, T, pairList, W, H, frac = 0.45, pad = 10, bottom = 26, top = 8, labelW, labelH = 17 }) {
-  const lens = items.map((it) => length(it.p, T));
-  const maxL = Math.max(...lens);
-  const vec = items.map((it, i) => [lens[i] * Math.cos(it.angle * RAD), lens[i] * Math.sin(it.angle * RAD)]);
-  const corners = pairList.map(([i, j]) => [vec[i][0] + vec[j][0], vec[i][1] + vec[j][1]]);
-  const extents = (s) => {
-    let minx = 0, maxx = 0, maxy = 0;
-    items.forEach((it, i) => {
-      const c = Math.cos(it.angle * RAD);
-      const x = s * vec[i][0], y = s * vec[i][1];
-      const w = (labelW ? labelW[i] : 60) + LABEL_GAP;
-      minx = Math.min(minx, c < 0 ? x - w : x);
-      maxx = Math.max(maxx, c >= 0 ? x + w : x);
-      maxy = Math.max(maxy, y + labelH + 6);
-    });
-    for (const c of corners) {
-      minx = Math.min(minx, s * c[0]); maxx = Math.max(maxx, s * c[0]); maxy = Math.max(maxy, s * c[1]);
-    }
-    return { minx, maxx, maxy };
-  };
-  let s = (frac * W) / maxL;
-  for (let k = 0; k < 40; k++) {
-    const e = extents(s);
-    const r = Math.min(1, (W - 2 * pad) / (e.maxx - e.minx), (H - bottom - top) / e.maxy);
-    if (r > 0.9995) break;
-    s *= r;
+const rectsOverlap = (a, b, pad = 0) => a.x0 < b.x1 + pad && b.x0 < a.x1 + pad && a.y0 < b.y1 + pad && b.y0 < a.y1 + pad;
+const overlapArea = (a, b) => Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0));
+const rectPointDist = (r, x, y) => Math.hypot(Math.max(r.x0 - x, 0, x - r.x1), Math.max(r.y0 - y, 0, y - r.y1));
+function segHitsRect(r, x1, y1, x2, y2) { // Liang-Barsky
+  let t0 = 0, t1 = 1;
+  const dx = x2 - x1, dy = y2 - y1;
+  for (const [p, q] of [[-dx, x1 - r.x0], [dx, r.x1 - x1], [-dy, y1 - r.y0], [dy, r.y1 - y1]]) {
+    if (p === 0) { if (q < 0) return false; continue; }
+    const t = q / p;
+    if (p < 0) { if (t > t1) return false; if (t > t0) t0 = t; } else { if (t < t0) return false; if (t < t1) t1 = t; }
   }
-  const e = extents(s);
-  const ox = W / 2 - (e.minx + e.maxx) / 2;
-  return { s, ox, oy: H - bottom };
+  return true;
+}
+function inQuad(q, x, y) { // q: four vertices in order (either orientation)
+  let pos = 0, neg = 0;
+  for (let k = 0; k < 4; k++) {
+    const [ax, ay] = q[k], [bx, by] = q[(k + 1) % 4];
+    const c = (bx - ax) * (y - ay) - (by - ay) * (x - ax);
+    if (c > 1e-9) pos++; else if (c < -1e-9) neg++;
+  }
+  return pos === 0 || neg === 0;
 }
 
 /**
- * Place label boxes just past the arrow tips, then separate overlaps. tips[i] = { x, y, L } in px,
- * widths[i] = text width. Returns boxes { i, w, h, cx, cy } (centers) kept inside [0, W] and above oy + 3.
+ * Place one label per answer in a W x H frame. tips[i] = { x, y } in px, (ox, oy) the origin, widths[i] the text
+ * width, h the label height, titles a list of axis-title boxes { x0, y0, x1, y1 }, sel the selected pair, and prev
+ * the boxes returned by the previous call (or null).
+ * Candidates for each label are 12 directions (every 30 degrees) at three gaps from the handle. Hard rules, as large
+ * costs so that the least-overlap candidate wins when none is feasible: inside the frame (2 px), no overlap with
+ * another label, a handle (radius 6.5 + 3), or an axis title. Soft rules, in decreasing weight: covering the selected
+ * parallelogram (heaviest when the pair is within 20 degrees, a thin sliver), crossing an arrow shaft, crossing an
+ * axis line, then the distance from the tip and the preference for the outward direction (or, for a tip within 30 px
+ * of another tip, the perpendicular side facing away from it). A label keeps its previous slot while it is feasible.
+ * Returns boxes { i, w, h, cx, cy, key } (centers), never throws.
  */
-export function placeLabels({ items, tips, ox, oy, W, widths, rMin, h = 17 }) {
-  const n = items.length;
-  const clamp = (b, low = oy - 4) => {
-    b.cx = Math.min(W - 2 - b.w / 2, Math.max(2 + b.w / 2, b.cx));
-    b.cy = Math.min(low - b.h / 2, Math.max(2 + b.h / 2, b.cy));
-  };
-  const boxes = items.map((it, i) => {
-    const a = it.angle * RAD, c = Math.cos(a), s = Math.sin(a);
-    const r = Math.max(tips[i].L, rMin) + 9;
-    const w = widths[i] + 6;
-    const side = c >= 0 ? 1 : -1;
-    return { i, w, h, cx: ox + r * c + (side * w / 2) * (0.6 + 0.4 * Math.abs(c)), cy: oy - r * s - (s * h) / 2 - 2 };
-  });
-  boxes.forEach((b) => clamp(b));
-  for (let it = 0; it < 200; it++) {
-    let moved = false;
-    for (let m = 0; m < n; m++) {
-      for (let k = m + 1; k < n; k++) {
-        const A = boxes[m], B = boxes[k];
-        const dx = (A.w + B.w) / 2 - Math.abs(A.cx - B.cx);
-        const dy = (A.h + B.h) / 2 - Math.abs(A.cy - B.cy);
-        if (dx > 0 && dy > -1) {
-          const dir = A.cy <= B.cy ? -1 : 1;
-          const push = (dy + 1) / 2 + 0.25;
-          A.cy += dir * push; B.cy -= dir * push;
-          moved = true;
+export function placeLabelsPlane({ tips, ox, oy, W, H, widths, h = 17, titles = [], sel = [0, 1], prev = null }) {
+  const n = tips.length;
+  const [sa, sb] = sel;
+  const quad = [[ox, oy], [tips[sa].x, tips[sa].y], [tips[sa].x + tips[sb].x - ox, tips[sa].y + tips[sb].y - oy], [tips[sb].x, tips[sb].y]];
+  const dA = Math.atan2(oy - tips[sa].y, tips[sa].x - ox), dB = Math.atan2(oy - tips[sb].y, tips[sb].x - ox);
+  let between = Math.abs(dA - dB) % (2 * Math.PI);
+  between = Math.min(between, 2 * Math.PI - between);
+  const wSliver = between < (20 * Math.PI) / 180 ? 900 : 150;
+  const frame = { x0: 2, y0: 2, x1: W - 2, y1: H - 2 };
+
+  // Candidate boxes and their unary costs (everything except label-label overlap).
+  const cands = [], unary = [];
+  for (let i = 0; i < n; i++) {
+    const t = tips[i], w = widths[i] + 6, hw = w / 2, hh = h / 2;
+    const len = Math.hypot(t.x - ox, t.y - oy) || 1;
+    const out = [(t.x - ox) / len, (t.y - oy) / len];
+    let pref = out, wPref = 5;
+    let near = Infinity, nj = -1;
+    for (let j = 0; j < n; j++) {
+      if (j === i) continue;
+      const d = Math.hypot(tips[j].x - t.x, tips[j].y - t.y);
+      if (d < 30 && d < near) { near = d; nj = j; }
+    }
+    if (nj >= 0) {
+      const n1 = [-out[1], out[0]], n2 = [out[1], -out[0]];
+      const dot = n1[0] * (tips[nj].x - t.x) + n1[1] * (tips[nj].y - t.y);
+      pref = dot < -1e-9 || (Math.abs(dot) <= 1e-9 && i < nj) ? n1 : n2;
+      wPref = 14;
+    }
+    const ci = [], ui = [];
+    for (let g = 0; g < GAPS.length; g++) {
+      for (let k = 0; k < DIRS; k++) {
+        const th = (k * 2 * Math.PI) / DIRS, ux = Math.cos(th), uy = Math.sin(th);
+        const support = Math.min(hw / Math.max(Math.abs(ux), 1e-9), hh / Math.max(Math.abs(uy), 1e-9));
+        const d = HANDLE_R + GAPS[g] + support;
+        const cx = t.x + ux * d, cy = t.y + uy * d;
+        const r = { x0: cx - hw, y0: cy - hh, x1: cx + hw, y1: cy + hh, cx, cy, w, h, key: g * DIRS + k };
+        let c = 0;
+        // hard rules
+        const over = Math.max(0, frame.x0 - r.x0, r.x1 - frame.x1, frame.y0 - r.y0, r.y1 - frame.y1);
+        if (over > 0) c += HARD + 100 * over;
+        for (const tt of titles) if (rectsOverlap(r, tt, 0)) c += HARD + overlapArea(r, tt) + 50;
+        for (let j = 0; j < n; j++) {
+          const dd = rectPointDist(r, tips[j].x, tips[j].y);
+          if (dd < HANDLE_R + 3) c += HARD + 500 * (HANDLE_R + 3 - dd);
         }
+        // soft rules
+        if (segHitsRect(r, quad[0][0], quad[0][1], quad[1][0], quad[1][1]) || segHitsRect(r, quad[1][0], quad[1][1], quad[2][0], quad[2][1])
+          || segHitsRect(r, quad[2][0], quad[2][1], quad[3][0], quad[3][1]) || segHitsRect(r, quad[3][0], quad[3][1], quad[0][0], quad[0][1])) {
+          let inside = 0, tot = 0;
+          for (let a = 0; a < 6; a++) for (let b = 0; b < 3; b++) { tot++; if (inQuad(quad, r.x0 + ((a + 0.5) * w) / 6, r.y0 + ((b + 0.5) * h) / 3)) inside++; }
+          c += wSliver * (0.4 + (0.6 * inside) / tot);
+        } else if (inQuad(quad, cx, cy)) c += wSliver;
+        for (let j = 0; j < n; j++) if (segHitsRect(r, ox, oy, tips[j].x, tips[j].y)) c += 50;
+        if (r.y0 < oy && r.y1 > oy) c += 18;
+        if (r.x0 < ox && r.x1 > ox) c += 18;
+        c += 0.35 * (d - support) + wPref * (1 - (ux * pref[0] + uy * pref[1]));
+        if (prev && prev[i] && prev[i].key === r.key) c -= STAY;
+        ci.push(r); ui.push(c);
       }
     }
-    for (const B of boxes) {
-      for (const t of tips) {
-        const dx = B.w / 2 + 10 - Math.abs(B.cx - t.x), dy = B.h / 2 + 10 - Math.abs(B.cy - t.y);
-        if (dx > 0 && dy > 0) { B.cy = t.y - 10 - B.h / 2 - 1; moved = true; }
-      }
-    }
-    boxes.forEach((b) => clamp(b));
-    if (!moved) break;
+    cands.push(ci); unary.push(ui);
   }
-  const hits = (B) => {
-    const x0 = B.cx - B.w / 2, x1 = B.cx + B.w / 2, y0 = B.cy - B.h / 2, y1 = B.cy + B.h / 2;
-    if (x0 < 2 || x1 > W - 2 || y0 < 2 || y1 > oy + 3) return true;
-    for (const O of boxes) {
-      if (O !== B && Math.abs(O.cx - B.cx) < (O.w + B.w) / 2 && Math.abs(O.cy - B.cy) < (O.h + B.h) / 2) return true;
-    }
-    for (let k = 0; k < n; k++) {
-      const t = tips[k];
-      if (t.x > x0 - 9 && t.x < x1 + 9 && t.y > y0 - 9 && t.y < y1 + 9) return true;
-      if (k === B.i) continue;
-      for (let u = 0; u <= 1; u += 0.02) {
-        const x = ox + (t.x - ox) * u, y = oy + (t.y - oy) * u;
-        if (x > x0 - 2 && x < x1 + 2 && y > y0 - 2 && y < y1 + 2) return true;
-      }
-    }
-    return false;
-  };
-  for (const B of boxes) {
-    if (!hits(B)) continue;
-    const t = tips[B.i], keep = { cx: B.cx, cy: B.cy };
-    const cands = [];
-    for (let dx = -2; dx <= 2; dx++) for (let dy = -3; dy <= 2; dy++) {
-      cands.push([t.x + dx * (B.w / 2 + 8) * 0.8, t.y + dy * (B.h + 6) + (dy >= 0 ? B.h / 2 + 10 : -(B.h / 2 + 10))]);
-    }
-    cands.sort((p, q) => Math.hypot(p[0] - keep.cx, p[1] - keep.cy) - Math.hypot(q[0] - keep.cx, q[1] - keep.cy));
-    let ok = false;
-    for (const [cx, cy] of cands) { B.cx = cx; B.cy = cy; clamp(B, oy + 3); if (!hits(B)) { ok = true; break; } }
-    if (!ok) { B.cx = keep.cx; B.cy = keep.cy; }
-  }
-  return boxes;
-}
 
-/**
- * Fit the view to what is drawn: the origin, every tip with a share of its label, and the far corner a + b of
- * each pair in pairList. Uniform scale, origin wherever the fit puts it. The frame is W wide and between
- * hMin and hMax tall (or hFixed). Returns { s, ox, oy, H }; the baseline sits `margin` above the bottom.
- */
-export function fitContent({ items, T, pairList, W, hMin, hMax, hFixed, margin = 12, labelW, labelH = 17, labelShare = 0.1, leftShare = 0.7 }) {
-  const lens = items.map((it) => length(it.p, T));
-  const maxL = Math.max(...lens);
-  const vec = items.map((it, i) => [lens[i] * Math.cos(it.angle * RAD), lens[i] * Math.sin(it.angle * RAD)]);
-  const corners = pairList.map(([i, j]) => [vec[i][0] + vec[j][0], vec[i][1] + vec[j][1]]);
-  const top = hFixed ? hFixed : hMax;
-  const extents = (s) => {
-    let minx = 0, maxx = 0, maxy = 0;
-    items.forEach((it, i) => {
-      const x = s * vec[i][0], y = s * vec[i][1];
-      const w = ((labelW ? labelW[i] : 60) + LABEL_GAP);
-      minx = Math.min(minx, x - (it.angle > 90 ? w * leftShare : 6));
-      maxx = Math.max(maxx, x + (it.angle <= 90 ? w * labelShare : 6));
-      maxy = Math.max(maxy, y + labelH + 6);
-    });
-    for (const c of corners) { minx = Math.min(minx, s * c[0]); maxx = Math.max(maxx, s * c[0]); maxy = Math.max(maxy, s * c[1]); }
-    return { minx, maxx, maxy };
+  const pairCost = (a, b) => (rectsOverlap(a, b, 0) ? HARD + overlapArea(a, b) + 50 : 0);
+  const total = (pick) => {
+    let c = 0;
+    for (let i = 0; i < n; i++) {
+      c += unary[i][pick[i]];
+      for (let j = i + 1; j < n; j++) c += pairCost(cands[i][pick[i]], cands[j][pick[j]]);
+    }
+    return c;
   };
-  let s = (0.9 * W) / maxL;
-  for (let k = 0; k < 60; k++) {
-    const e = extents(s);
-    const r = Math.min((W - 2 * margin) / (e.maxx - e.minx), (top - 2 * margin) / e.maxy);
-    if (Math.abs(r - 1) < 0.0005) break;
-    s *= r;
+  const descend = (pick) => {
+    for (let sweep = 0; sweep < 8; sweep++) {
+      let moved = false;
+      for (let i = 0; i < n; i++) {
+        let best = pick[i], bc = Infinity;
+        for (let c = 0; c < cands[i].length; c++) {
+          let v = unary[i][c];
+          for (let j = 0; j < n; j++) if (j !== i) v += pairCost(cands[i][c], cands[j][pick[j]]);
+          if (v < bc - 1e-9) { bc = v; best = c; }
+        }
+        if (best !== pick[i]) { pick[i] = best; moved = true; }
+      }
+      if (!moved) break;
+    }
+  };
+  const argmin = (a) => a.reduce((m, v, k) => (v < a[m] ? k : m), 0);
+  let pick = unary.map(argmin);
+  descend(pick);
+  let bestPick = pick, bestCost = total(pick);
+  // Pair moves for labels still in conflict, then seeded restarts, until no hard rule is broken.
+  const conflicts = (pk) => {
+    const bad = new Set();
+    for (let i = 0; i < n; i++) {
+      if (unary[i][pk[i]] >= HARD) bad.add(i);
+      for (let j = i + 1; j < n; j++) if (pairCost(cands[i][pk[i]], cands[j][pk[j]]) > 0) { bad.add(i); bad.add(j); }
+    }
+    return [...bad];
+  };
+  let bad = conflicts(bestPick);
+  if (bad.length) {
+    for (const i of bad) for (const j of bad) {
+      if (j <= i) continue;
+      const base = bestPick.slice();
+      for (let a = 0; a < cands[i].length; a++) for (let b = 0; b < cands[j].length; b++) {
+        const pk = base.slice(); pk[i] = a; pk[j] = b;
+        const c = total(pk);
+        if (c < bestCost - 1e-9) { descend(pk); const c2 = total(pk); if (c2 < bestCost - 1e-9) { bestCost = c2; bestPick = pk.slice(); } }
+      }
+    }
+    bad = conflicts(bestPick);
   }
-  for (let k = 0; k < 200; k++) {
-    const q = extents(s);
-    if (q.maxx - q.minx <= W - 2 * margin && q.maxy <= top - 2 * margin) break;
-    s *= 0.999;
+  let seed = 12345;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let r = 0; r < 60 && bad.length; r++) {
+    const pk = unary.map((u) => { const order = u.map((_, k) => k).sort((x, y) => u[x] - u[y]); return order[Math.floor(rnd() * rnd() * 10)]; });
+    descend(pk);
+    const c = total(pk);
+    if (c < bestCost - 1e-9) { bestCost = c; bestPick = pk; bad = conflicts(bestPick); }
   }
-  const e = extents(s);
-  const H = hFixed ? hFixed : Math.round(Math.min(hMax, Math.max(hMin, e.maxy + 2 * margin)));
-  return { s, ox: margin - e.minx, oy: H - margin, H, content: { w: e.maxx - e.minx, h: e.maxy } };
+  return bestPick.map((c, i) => { const r = cands[i][c]; return { i, w: r.w, h: r.h, cx: r.cx, cy: r.cy, key: r.key }; });
 }

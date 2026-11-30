@@ -7,7 +7,8 @@
   "model": "Qwen3 14B",
   "N": 200,
   "Tprime": 1.0,
-  "embedder": "Qwen/Qwen3-Embedding-0.6B"
+  "embedder": "Qwen/Qwen3-Embedding-0.6B",
+  "ideas": "gift.ideas.json"
  },
  {
   "id": "city",
@@ -17,7 +18,8 @@
   "model": "Qwen3 14B",
   "N": 200,
   "Tprime": 1.0,
-  "embedder": "Qwen/Qwen3-Embedding-0.6B"
+  "embedder": "Qwen/Qwen3-Embedding-0.6B",
+  "ideas": "city.ideas.json"
  },
  {
   "id": "firstdate",
@@ -27,7 +29,8 @@
   "model": "Qwen3 14B",
   "N": 200,
   "Tprime": 1.0,
-  "embedder": "Qwen/Qwen3-Embedding-0.6B"
+  "embedder": "Qwen/Qwen3-Embedding-0.6B",
+  "ideas": "firstdate.ideas.json"
  },
  {
   "id": "dinner",
@@ -37,7 +40,8 @@
   "model": "Qwen3 14B",
   "N": 200,
   "Tprime": 1.0,
-  "embedder": "Qwen/Qwen3-Embedding-0.6B"
+  "embedder": "Qwen/Qwen3-Embedding-0.6B",
+  "ideas": "dinner.ideas.json"
  },
  {
   "id": "story",
@@ -47,6 +51,7 @@
   "model": "Qwen3 14B",
   "N": 200,
   "Tprime": 1.0,
-  "embedder": "Qwen/Qwen3-Embedding-0.6B"
+  "embedder": "Qwen/Qwen3-Embedding-0.6B",
+  "ideas": "story.ideas.json"
  }
 ]

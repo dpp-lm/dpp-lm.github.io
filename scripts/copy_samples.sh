@@ -15,7 +15,7 @@ d = sys.argv[1]
 out = []
 for s in ["gift", "city", "firstdate", "dinner", "story"]:
     p = json.load(open(f"{d}/{s}.json"))
-    out.append({"id": s, "prompt": p["prompt"], "pool": f"{s}.json", "gram": f"{s}.G.bin",
+    out.append({"id": s, "prompt": p["prompt"], "pool": f"{s}.json", "gram": f"{s}.G.bin", "ideas": f"{s}.ideas.json",
                 "model": p["modelName"], "N": p["N"], "Tprime": p["Tprime"],
                 "embedder": "Qwen/Qwen3-Embedding-0.6B"})
 json.dump(out, open(f"{d}/index.json", "w"), indent=1)

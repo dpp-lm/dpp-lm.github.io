@@ -1,7 +1,7 @@
 // Pure logic for the samples widget. Mirrors the demo (dpp-lm-demo/js/main.js): same-string rows of the
 // Gram matrix are merged, the Sample mode draws from the K-DPP with column scales log(w), MAP runs the
 // greedy on log kappa.
-import { eigSym, kdpp, greedyMAPLog, columnLogScale, quality, diversity, mulberry32 } from './vendor/dpp.js';
+import { kdpp, greedyMAPLog, columnLogScale, quality, diversity, mulberry32 } from './vendor/dpp.js';
 
 export const T_RANGE = { sample: { min: 0.43, max: 1.22, log: false }, map: { min: 1, max: 500, log: true } };
 export const K_RANGE = { min: 3, max: 8 };
@@ -27,10 +27,9 @@ export function makePool(pool, gramBuf) {
   const N = pool.samples.length;
   const G = mergeDuplicates(pool.samples, parseGram(gramBuf, N));
   const out = {
-    N, G, proj: null, texts: pool.samples.map((s) => s.text),
+    N, G, texts: pool.samples.map((s) => s.text),
     logp: pool.samples.map((s) => s.logp), logq: pool.samples.map((s) => s.logq),
   };
-  out.proj = project2(G, N);
   return out;
 }
 
@@ -78,54 +77,44 @@ export function describe(pool, set) {
 
 export const fmt = (x, d = 2) => (x === -Infinity ? '−∞' : (x < 0 ? '−' : '') + Math.abs(x).toFixed(d));
 
-/**
- * Classical MDS of the unit embeddings from their Gram matrix: double-center G, take the top two
- * eigenvectors scaled by the square root of their eigenvalues. Squared distances in the plane approximate
- * G_ii + G_jj - 2 G_ij = 2 - 2 G_ij for unit vectors, exactly when G has rank 2.
- */
-export function project2(G, N) {
-  const rm = new Float64Array(N); let tot = 0;
-  for (let i = 0; i < N; i++) { let s = 0; for (let j = 0; j < N; j++) s += G[i * N + j]; rm[i] = s / N; tot += s; }
-  tot /= N * N;
-  const B = new Float64Array(N * N);
-  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) B[i * N + j] = G[i * N + j] - rm[i] - rm[j] + tot;
-  const { values, vectors } = eigSym(B, N);
-  const x = new Float64Array(N), y = new Float64Array(N);
-  const sx = Math.sqrt(Math.max(0, values[0])), sy = Math.sqrt(Math.max(0, values[1]));
-  for (let i = 0; i < N; i++) { x[i] = sx * vectors[0][i]; y[i] = sy * vectors[1][i]; }
-  return { x, y };
-}
-
-/** Distinct strings: for each, the first index and the number of draws. Dots are drawn per string. */
-export function distinctDots(texts) {
-  const m = new Map();
-  texts.forEach((t, i) => { const e = m.get(t); if (e) e.count++; else m.set(t, { i, count: 1 }); });
-  return [...m.values()];
-}
-
-export const STOP_WORDS = new Set(['a', 'an', 'the', 'of', 'to', 'and', 'or', 'in', 'for', 'with', 'your', 'their', 'would', 'make', 'makes', 'is', 'that', 'it', 'as', 'on']);
-export const words = (text) => text.toLowerCase().match(/[a-z0-9]+(?:'[a-z]+)?/g) || [];
+export const HL_COUNT = 8;
 
 /**
- * Words (lowercase, no punctuation) that occur in at least ceil(K/2)+1 of the K answers, counting each
- * answer once. Stop words and the words of `prompt` are ignored.
+ * Splits `text` into {t, idea} pieces (idea is null for plain text) whose t concatenate to the text.
+ * `spans` is a list of [phrase, ideaId]. Every case-sensitive occurrence of each phrase is marked.
+ * Overlapping occurrences are resolved left to right, the longer phrase first.
  */
-export function repeatedWords(texts, prompt = '') {
-  const K = texts.length, need = Math.ceil(K / 2) + 1;
-  const skip = new Set([...STOP_WORDS, ...words(prompt)]);
-  const df = new Map();
-  for (const t of texts) for (const w of new Set(words(t))) if (!skip.has(w)) df.set(w, (df.get(w) || 0) + 1);
-  return new Set([...df].filter(([, c]) => c >= need).map(([w]) => w));
-}
-
-/** Splits a text into {t, mark} pieces; mark is true for words in `set`. */
-export function markSegments(text, set) {
-  const out = []; let last = 0;
-  for (const m of text.matchAll(/[A-Za-z0-9]+(?:'[A-Za-z]+)?/g)) {
-    if (!set.has(m[0].toLowerCase())) continue;
-    if (m.index > last) out.push({ t: text.slice(last, m.index), mark: false });
-    out.push({ t: m[0], mark: true }); last = m.index + m[0].length;
+export function ideaSegments(text, spans) {
+  const occ = [];
+  for (const [phrase, idea] of spans || []) {
+    if (!phrase) continue;
+    for (let i = text.indexOf(phrase); i >= 0; i = text.indexOf(phrase, i + 1)) occ.push({ start: i, end: i + phrase.length, idea });
   }
-  if (last < text.length) out.push({ t: text.slice(last), mark: false });
+  occ.sort((a, b) => a.start - b.start || (b.end - b.start) - (a.end - a.start));
+  const out = []; let last = 0;
+  for (const o of occ) {
+    if (o.start < last) continue;
+    if (o.start > last) out.push({ t: text.slice(last, o.start), idea: null });
+    out.push({ t: text.slice(o.start, o.end), idea: o.idea }); last = o.end;
+  }
+  if (last < text.length || !out.length) out.push({ t: text.slice(last), idea: null });
   return out;
+}
+
+/**
+ * One highlight index (1..HL_COUNT) per idea, shared by both lists. Ideas are ranked by the number of answers
+ * (both lists together, a repeated answer counts each time) whose spans contain them, descending, ties by first
+ * appearance (list A in order, then list B). The top HL_COUNT get 1..HL_COUNT. Further ideas are not in the map.
+ * `spansOf(text)` returns the [phrase, ideaId] list of an answer.
+ */
+export function ideaColors(textsA, textsB, spansOf) {
+  const stat = new Map();
+  for (const t of [...textsA, ...textsB]) {
+    for (const id of new Set((spansOf(t) || []).map((s) => s[1]))) {
+      const e = stat.get(id) || stat.set(id, { id, n: 0, first: stat.size }).get(id);
+      e.n++;
+    }
+  }
+  const ranked = [...stat.values()].sort((a, b) => b.n - a.n || a.first - b.first).slice(0, HL_COUNT);
+  return new Map(ranked.map((e, i) => [e.id, i + 1]));
 }

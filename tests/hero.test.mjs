@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { HERO_TOY, HERO_AXES } from '../js/toy-hero.js';
+import { TOY, TOY_AXES } from '../js/toy.js';
 import { pairDet, normalizer, indepPairs, sin2 } from '../js/w-volume-lib.js';
 import { layoutHero, tipUnit, MARGIN } from '../js/w-hero-lib.js';
 
 const T = 1;
 const near = (a, b, tol = 1e-3) => assert.ok(Math.abs(a - b) <= tol, `${a} vs ${b}`);
-const Z = normalizer(HERO_TOY, T);
-const dpp = (i, j) => pairDet(HERO_TOY[i], HERO_TOY[j], T) / Z;
-const ind = (i, j) => 2 * HERO_TOY[i].p * HERO_TOY[j].p;
+const Z = normalizer(TOY, T);
+const dpp = (i, j) => pairDet(TOY[i], TOY[j], T) / Z;
+const ind = (i, j) => 2 * TOY[i].p * TOY[j].p;
 const SEQUENCE = [[0, 1], [0, 2], [2, 3], [1, 4], [4, 5], [2, 5]];
 
 test('probabilities at T = 1', () => {
@@ -17,7 +17,7 @@ test('probabilities at T = 1', () => {
   near(dpp(0, 2), 0.1561); near(ind(0, 2), 0.1080);
   near(dpp(2, 4), 0.0612); near(ind(2, 4), 0.0360);
   near(dpp(0, 1) + dpp(2, 3) + dpp(4, 5), 0.00676, 1e-4);
-  const rows = indepPairs(HERO_TOY).rows;
+  const rows = indepPairs(TOY).rows;
   assert.equal(rows.length, 15);
   const gift = (i) => i >> 1;
   let n = 0;
@@ -28,10 +28,10 @@ test('probabilities at T = 1', () => {
 test('angles: at most 127 degrees apart and 53 or more from opposite', () => {
   let maxA = 0, minOpp = 180;
   for (let i = 0; i < 6; i++) for (let j = i + 1; j < 6; j++) {
-    let d = Math.abs(HERO_TOY[i].angle - HERO_TOY[j].angle) % 360;
+    let d = Math.abs(TOY[i].angle - TOY[j].angle) % 360;
     if (d > 180) d = 360 - d;
     if (i >> 1 !== j >> 1) { maxA = Math.max(maxA, d); minOpp = Math.min(minOpp, 180 - d); }
-    else assert.ok(sin2(HERO_TOY[i], HERO_TOY[j]) < 0.1);
+    else assert.ok(sin2(TOY[i], TOY[j]) < 0.1);
   }
   near(maxA, 127, 0.5);
   assert.ok(minOpp >= 53 - 0.5, `${minOpp}`);
@@ -48,7 +48,7 @@ function segRect(x1, y1, x2, y2, b) {
 const rectDist = (x, y, b) => Math.hypot(Math.min(b.x + b.w, Math.max(b.x, x)) - x, Math.min(b.y + b.h, Math.max(b.y, y)) - y);
 
 const WIDTHS = [250, 288, 320, 328, 343, 358, 390, 420];
-const mk = (W) => layoutHero({ items: HERO_TOY, T, W, H: Math.round(0.76 * W), labelW: HERO_TOY.map((it) => 6.6 * it.short.length), labelH: 17, avoidPairs: SEQUENCE });
+const mk = (W) => layoutHero({ items: TOY, T, W, H: Math.round(0.76 * W), labelW: TOY.map((it) => 6.6 * it.short.length), labelH: 17, avoidPairs: SEQUENCE });
 const polyRect = (pts, b) => {
   const inR = ([x, y]) => x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h;
   if (pts.some(inR)) return true;
@@ -73,7 +73,7 @@ for (const W of WIDTHS) {
     const inside = (x, y, m) => x >= m - 1e-9 && x <= W - m + 1e-9 && y >= m - 1e-9 && y <= H - m + 1e-9;
     assert.ok(inside(ox, oy, MARGIN));
     tips.forEach((t, i) => assert.ok(inside(t.x - 6.5, t.y - 6.5, MARGIN) && inside(t.x + 6.5, t.y + 6.5, MARGIN), `tip ${i}`));
-    const u = HERO_TOY.map((it) => tipUnit(it, T));
+    const u = TOY.map((it) => tipUnit(it, T));
     for (let i = 0; i < 6; i++) for (let j = i + 1; j < 6; j++) {
       assert.ok(inside(ox + (u[i][0] + u[j][0]) * s, oy - (u[i][1] + u[j][1]) * s, MARGIN), `corner ${i},${j}`);
     }
@@ -88,7 +88,7 @@ for (const W of WIDTHS) {
       for (const [k, tt] of Object.entries(titles)) assert.ok(!overlap(b, tt.box), `label ${i} vs title ${k}`);
       slivers.forEach((pl, g) => assert.ok(!polyRect(pl, { x: b.x - 2, y: b.y - 2, w: b.w + 4, h: b.h + 4 }), `label ${i} on sliver ${g}`));
     });
-    assert.deepEqual(Object.keys(titles).sort(), Object.keys(HERO_AXES).sort());
+    assert.deepEqual(Object.keys(titles).sort(), Object.keys(TOY_AXES).sort());
   });
 }
 

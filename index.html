@@ -9,11 +9,11 @@
 <meta property="og:title" content="A Model of Diverse Sampling from Language Models">
 <meta property="og:description" content="A model of diverse sampling from language models: a determinantal point process over strings, approximated on a pool of candidates. Interactive explanation, results, and live demo.">
 <meta property="og:url" content="https://dpp-lm.github.io/">
-<meta property="og:image" content="https://dpp-lm.github.io/assets/og.png">
+<meta property="og:image" content="https://dpp-lm.github.io/assets/og.png?v=20261128">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="A Model of Diverse Sampling from Language Models">
 <meta name="twitter:description" content="A model of diverse sampling from language models: a determinantal point process over strings, approximated on a pool of candidates. Interactive explanation, results, and live demo.">
-<meta name="twitter:image" content="https://dpp-lm.github.io/assets/og.png">
+<meta name="twitter:image" content="https://dpp-lm.github.io/assets/og.png?v=20261128">
 <link rel="canonical" href="https://dpp-lm.github.io/">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131415" media="(prefers-color-scheme: dark)">
@@ -47,10 +47,10 @@
     <a class="brand" href="#top">PoolDPP</a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#idea">Idea</a>
+      <a href="#demo">Demo</a>
       <a href="#model">Model</a>
       <a href="#algorithm">Algorithm</a>
       <a href="#results">Results</a>
-      <a href="#demo">Demo</a>
       <a href="#cite">Cite</a>
     </nav>
     <button class="theme-btn theme-nav" type="button">Theme: system</button>
@@ -81,10 +81,10 @@
       <span><sup>8</sup>CHI-FRO</span>
     </p>
     <p class="buttons">
+      <a class="btn btn-primary" href="/demo/">Live demo</a>
       <a class="btn btn-primary" href="https://arxiv.org/abs/2611.25003">Paper</a>
       <a class="btn" href="https://neurips.cc/virtual/2026/poster/151475">NeurIPS page</a>
       <a class="btn" href="https://github.com/rycolab/pool-dpp">Experiment code</a>
-      <a class="btn" href="/demo/">Live demo</a>
       <a class="btn" href="#cite">Cite</a>
     </p>
     </div>
@@ -105,13 +105,24 @@
 
 <section class="sec" id="idea" aria-labelledby="idea-h">
   <div class="prose">
-    <h2 id="idea-h">Independent samples repeat the same idea</h2>
-    <p>Ask a language model to “Suggest a birthday gift for a friend.” five times, and the answers cluster around a few ideas in different words. The model draws each string on its own, so a repeat costs nothing. The figure maps a pool of 200 draws from Qwen3 14B, each placed by an embedding of its text. It marks five independent samples and the five answers that PoolDPP picks from the same pool.</p>
-    <p class="try"><strong>Try it.</strong> Choose another prompt and draw new independent samples, then compare where the two sets sit on the map.</p>
+    <p>Ask a language model to “Suggest a birthday gift for a friend.” five times, and the answers cluster around a few ideas in different words:</p>
   </div>
   <div class="wide"><div class="widget" data-widget="samples"><noscript><p class="widget-error">This figure needs JavaScript.</p></noscript></div></div>
   <div class="prose">
-    <aside class="finding"><p>Independent samples often land close together. PoolDPP's picks from the same pool are spread out.</p></aside>
+    <aside class="finding"><p>Independent samples often repeat one idea in different words. On all five prompts, PoolDPP-MAP's picks at T = 10 contain more distinct ideas than independent samples on average, and score higher on diversity.</p></aside>
+  </div>
+</section>
+
+<section class="sec" id="demo" aria-labelledby="demo-h">
+  <div class="wide">
+    <div class="demo-card">
+      <a class="demo-shot" href="/demo/"><img src="assets/demo.png" width="2400" height="1440" loading="lazy" alt="The live demo: a 3-D view of 200 completions with the selected set and its spanned volume"></a>
+      <div class="demo-text">
+        <h2 id="demo-h">Try it on a live model</h2>
+        <p>Type a prompt and compare independent samples with the set PoolDPP picks. The demo runs Qwen3 14B on the authors' GPU server, and the demo page states what it logs.</p>
+        <p><a class="btn btn-primary" href="/demo/">Open the live demo</a></p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -119,9 +130,8 @@
   <div class="prose">
     <h2 id="model-h">Diversity as volume</h2>
     <p>Think of each answer as an arrow. Its direction is its meaning, given by an embedding, and its length grows with its quality, given by the language model's probability. A DPP gives a set of answers a probability proportional to the squared area that their arrows span.</p>
-    <p class="try"><strong>Try it.</strong> Pick two arrows and read the parallelogram they span. Then move the global temperature T, which sets how much the arrows' lengths differ.</p>
+    <p class="try"><strong>Try it.</strong> In the <a href="/demo/">live demo</a>, the answers PoolDPP picks for your prompt are drawn as arrows, with the volume they span for sets of up to three.</p>
   </div>
-  <div class="wide"><div class="widget" data-widget="volume"><noscript><p class="widget-error">This figure needs JavaScript.</p></noscript></div></div>
   <div class="prose">
     <h3 class="insym">Formally</h3>
     <p>Each answer \(y\) has a quality \(\kappa(y) \ge 0\) and a unit embedding \(\phi(y)\). Its arrow is the quality-scaled embedding \(\sqrt{\kappa(y)}\,\phi(y)\). A DPP combines the two in the kernel</p>
@@ -142,10 +152,15 @@
       <li>Give each string the importance weight \(w = \kappa / q\), which corrects for drawing from \(q\) instead of the target quality \(\kappa\).</li>
       <li>Run a K-DPP on the pool, with \(\sqrt{w/N}\,\phi\) as each draw's arrow.</li>
     </ol>
-    <p>The pool supports two modes. PoolDPP-Samp draws a set from the pool K-DPP. PoolDPP-MAP looks for the pool's set of largest determinant with a greedy algorithm, using \(\kappa\) in place of \(w\). The figure runs PoolDPP-Samp on the toy model of the previous section, where the exact target is known.</p>
+    <p>The pool supports two modes. PoolDPP-Samp draws a set from the pool K-DPP. PoolDPP-MAP looks for the pool's set of largest determinant with a greedy algorithm, using \(\kappa\) in place of \(w\). For PoolDPP-Samp, the KL divergence from the target K-DPP decays as \(O(1/N)\) in the pool size \(N\).</p>
+  </div>
+<details class="more">
+  <summary><svg class="chev" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M4 2 L8 6 L4 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Pool size and the KL bound</summary>
+  <div class="prose">
+    <p>The figure runs PoolDPP-Samp on the toy model shown at the top of the page, where the exact target is known.</p>
     <p class="try"><strong>Try it.</strong> Draw pools of different sizes and compare each pool's distribution over pairs with the exact target. Then switch to the average over pools and read the chart of KL divergence against N.</p>
   </div>
-  <div class="wide"><div class="widget" data-widget="pool"><noscript><p class="widget-error">This figure needs JavaScript.</p></noscript></div></div>
+  <div class="wide"><div class="widget" data-widget="pool" data-lazy><noscript><p class="widget-error">This figure needs JavaScript.</p></noscript></div></div>
   <div class="prose">
     <aside class="finding"><p>A small pool misses rare answers, and its distribution is far from the target. Averaged over pools, the KL divergence falls as the pool grows and stays below the paper's bound.</p></aside>
     <aside class="guarantee">
@@ -155,6 +170,7 @@
       <p>where \(Z\) is the target's normalizer, \(\hat Z\) is its estimate from the pool, and \(\rho\) measures the mismatch between the proposal and the target (the second bound needs a finite \(\rho\)). The bound holds at every pool size and decays as \(1/N\). It is an upper bound, so the divergence can fall faster, as it does in the toy model above. It covers PoolDPP-Samp only: PoolDPP-MAP is a deterministic function of the pool and has no distributional guarantee. The theorems are formalized in Lean, see the <a href="https://github.com/rycolab/pool-dpp/tree/main/lean">Lean files</a>.</p>
     </aside>
   </div>
+</details>
 </section>
 
 <section class="sec" id="results" aria-labelledby="results-h">
@@ -164,19 +180,6 @@
   </div>
   <div class="wide"><div class="widget" data-widget="frontier"><noscript><p class="widget-error">This figure needs JavaScript.</p></noscript></div></div>
   </section>
-
-<section class="sec" id="demo" aria-labelledby="demo-h">
-  <div class="wide">
-    <div class="demo-card">
-      <a class="demo-shot" href="/demo/"><img src="assets/demo.png" width="2400" height="1440" loading="lazy" alt="The live demo: a 3-D view of 200 completions with the selected set and its spanned volume"></a>
-      <div class="demo-text">
-        <h2 id="demo-h">Try it on a live model</h2>
-        <p>Type a prompt and compare independent samples with the set PoolDPP picks. The demo runs Qwen3 14B on the authors' GPU server, and the demo page states what it logs.</p>
-        <p><a class="btn btn-primary" href="/demo/">Open the live demo</a></p>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section class="sec" id="cite" aria-labelledby="cite-h">
   <div class="prose">
@@ -194,6 +197,15 @@
   </div>
 </section>
 </main>
+
+<dialog id="toy-dialog" class="toy-dialog" aria-labelledby="toy-dialog-h" tabindex="-1" autofocus>
+  <div class="toy-head">
+    <h2 id="toy-dialog-h">Toy model</h2>
+    <button type="button" class="toy-close" aria-label="Close"><svg viewBox="0 0 14 14" width="14" height="14" aria-hidden="true"><path d="M2 2 L12 12 M12 2 L2 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  </div>
+  <p class="toy-lead">Pick two arrows and read the parallelogram they span. Then move the global temperature T, which sets how much the arrows' lengths differ.</p>
+  <div class="widget" data-widget="volume" data-lazy><noscript><p class="widget-error">This figure needs JavaScript.</p></noscript></div>
+</dialog>
 
 </body>
 </html>

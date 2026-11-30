@@ -1,15 +1,13 @@
 // Widget "volume": the squared area spanned by two quality-scaled embeddings is the 2-DPP score of a pair.
 import { TOY, TOY_PROMPT, TOY_AXES } from './toy.js';
 import { bindRange } from './ui-range.js';
-import { quality, length, sin2, dppPairs, indepPairs, topPair, mostDifferentPair, placeLabels } from './w-volume-lib.js';
+import { quality, length, sin2, dppPairs, indepPairs, topPair, mostDiversePair, placeLabelsPlane, foldAngle } from './w-volume-lib.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const RAD = Math.PI / 180;
 const T_MIN = 0.3, T_MAX = 5, T_DEFAULT = 1;
 const DEFAULT_SEL = [0, 1];
 const FONT = 12;
-// Arrows stay in the first quadrant, where a larger angle between two arrows always means a larger area.
-const A_MIN = 2, A_MAX = 88;
 
 const sliderToT = (v) => T_MIN * Math.pow(T_MAX / T_MIN, v / 1000);
 const tToSlider = (T) => (1000 * Math.log(T / T_MIN)) / Math.log(T_MAX / T_MIN);
@@ -63,7 +61,7 @@ export function mount(root) {
   const btns = h('div', 'wv-btns');
   const bSame = h('button', null, 'Same gift, two wordings');
   const bTop = h('button', null, 'Most likely pair');
-  const bDiff = h('button', null, 'Most different pair');
+  const bDiff = h('button', null, 'Most diverse pair');
   const bReset = h('button', null, 'Reset');
   for (const b of [bSame, bTop, bDiff, bReset]) b.type = 'button';
   btns.append(bSame, bTop, bDiff, bReset);
@@ -73,7 +71,7 @@ export function mount(root) {
   const grid = h('div', 'wv-grid');
   const plotPanel = h('div', 'wv-plotpanel');
   const plotBox = h('div', 'wv-plotbox');
-  const svg = el('svg', { class: 'wv-svg', role: 'group', 'aria-label': `Six answers as arrows from the origin. Horizontal: ${TOY_AXES.x.toLowerCase()}. Vertical: ${TOY_AXES.y.toLowerCase()}.` });
+  const svg = el('svg', { class: 'wv-svg', role: 'group', 'aria-label': `Six answers as arrows from the origin. Horizontal scale: ${TOY_AXES.left.toLowerCase()} to ${TOY_AXES.right.toLowerCase()}. Vertical scale: ${TOY_AXES.bottom.toLowerCase()} to ${TOY_AXES.top.toLowerCase()}.` });
   plotBox.append(svg);
   const plotNote = h('p', 'wv-help fig-note', 'Select two arrows or drag a tip. Length is the square root of quality, relative to the longest arrow.');
   const readout = h('div', 'wv-readout');
@@ -90,26 +88,30 @@ export function mount(root) {
   let anim = null;
   let drag = null;
   const measure = h('canvas').getContext('2d');
-  const labelWidths = () => {
+  const textWidths = (list, weight) => {
     const font = getComputedStyle(root).fontFamily || 'sans-serif';
-    measure.font = `600 ${FONT}px ${font}`;
-    return items.map((it) => measure.measureText(it.short).width);
+    measure.font = `${weight} ${FONT}px ${font}`;
+    return list.map((t) => measure.measureText(t).width);
   };
+  const labelWidths = () => {
+    return textWidths(items.map((it) => it.short), 600);
+  };
+  let lastBoxes = null;
 
-  // The plot is a square of side W, with the origin at its lower left.
+  // The plot is a square of side W with the origin at its center.
   function frame() {
-    return { W: Math.max(260, Math.min(SIDE_MAX, Math.floor(plotBox.clientWidth || 320))) };
+    return { W: Math.max(260, Math.min(520, Math.floor(plotBox.clientWidth || 320))) };
   }
   // One fixed frame for every pair, drag angle, and T. Scaling all lengths by one factor leaves the 2-DPP unchanged,
-  // so lengths are drawn relative to the longest arrow, which keeps R pixels. With angles in [A_MIN, A_MAX], a far
-  // corner lies within REACH * R of the origin along each axis, where REACH = 1 + the second-longest relative
-  // length at T_MAX. GUT holds the axis titles, left of the vertical axis and below the horizontal one.
+  // so lengths are drawn relative to the longest arrow, which keeps R pixels. A far corner a + b can point in any
+  // direction and lies within REACH * R of the origin, where REACH = 1 + the second-longest relative length at T_MAX.
+  // So R = (W / 2 - MARGIN) / REACH keeps every corner inside the frame.
   const REACH = (() => { const l = items.map((it) => length(it.p, T_MAX)).sort((a, b) => b - a); return 1 + l[1] / l[0]; })();
-  const MARGIN = 12, GUT = 18, SIDE_MAX = 440;
+  const MARGIN = 12;
   function viewAt(T) {
     const { W } = frame();
-    const R = (W - GUT - MARGIN) / REACH;
-    return { W, H: W, s: R / Math.max(...items.map((it) => length(it.p, T))), ox: GUT, oy: W - GUT, T };
+    const R = (W / 2 - MARGIN) / REACH;
+    return { W, H: W, s: R / Math.max(...items.map((it) => length(it.p, T))), ox: W / 2, oy: W / 2, T };
   }
   const tipAt = (i, v) => {
     const L = length(items[i].p, v.T) * v.s;
@@ -129,29 +131,53 @@ export function mount(root) {
     svg.textContent = '';
     const { ox, oy } = v;
     const [sa, sb] = state.sel;
-    svg.append(el('line', { class: 'wv-axis', x1: ox, y1: oy, x2: W, y2: oy }));
-    svg.append(el('line', { class: 'wv-axis', x1: ox, y1: oy, x2: ox, y2: 0 }));
-    svg.append(el('text', { class: 'wv-axt', x: W - 2, y: oy + 14, 'text-anchor': 'end' }, TOY_AXES.x));
-    svg.append(el('text', { class: 'wv-axt', transform: `translate(${ox - 6} 2) rotate(-90)`, 'text-anchor': 'end' }, TOY_AXES.y));
+    svg.append(el('line', { class: 'wv-axis', x1: 0, y1: oy, x2: W, y2: oy }));
+    svg.append(el('line', { class: 'wv-axis', x1: ox, y1: 0, x2: ox, y2: H }));
+    // Axis titles: left and right just above the ends of the horizontal line, top and bottom just right of the ends of the vertical line.
+    const tw = textWidths([TOY_AXES.left, TOY_AXES.right, TOY_AXES.top, TOY_AXES.bottom], 400).map((x) => x + 2);
+    const titleSpecs = [
+      { text: TOY_AXES.left, x: 4, y: oy - 5, anchor: 'start', w: tw[0] },
+      { text: TOY_AXES.right, x: W - 4, y: oy - 5, anchor: 'end', w: tw[1] },
+      { text: TOY_AXES.top, x: ox + 6, y: 15, anchor: 'start', w: tw[2] },
+      { text: TOY_AXES.bottom, x: ox + 6, y: H - 6, anchor: 'start', w: tw[3] },
+    ];
+    const titles = titleSpecs.map((t) => {
+      const x0 = t.anchor === 'end' ? t.x - t.w : t.x - 1;
+      return { x0, x1: x0 + t.w, y0: t.y - 12, y1: t.y + 3 };
+    });
+    for (const t of titleSpecs) svg.append(el('text', { class: 'wv-axt', x: t.x, y: t.y, 'text-anchor': t.anchor }, t.text));
 
     const tips = items.map((_, i) => tipAt(i, v));
     const A = tips[sa], B = tips[sb];
     const pts = [[ox, oy], [A.x, A.y], [A.x + B.x - ox, A.y + B.y - oy], [B.x, B.y]];
     svg.append(el('polygon', { class: 'wv-area', points: pts.map((p) => p.join(',')).join(' ') }));
-    const areaPx = Math.abs((A.x - ox) * (B.y - oy) - (A.y - oy) * (B.x - ox));
-    const areaText = areaPx > 12000 ? el('text', { class: 'wv-areatext', 'text-anchor': 'middle' }, `area² ${num(quality(items[sa].p, state.T) * quality(items[sb].p, state.T) * sin2(items[sa], items[sb]))}`) : null;
-    if (areaText) svg.append(areaText);
+    const areaVal = quality(items[sa].p, state.T) * quality(items[sb].p, state.T) * sin2(items[sa], items[sb]);
+    const areaText = el('text', { class: 'wv-areatext', 'text-anchor': 'middle' }, `area² ${num(areaVal)}`);
+    svg.append(areaText);
 
     const widths = labelWidths();
-    const boxes = placeLabels({ items, tips, ox, oy, W, widths, rMin: Math.max(34, 0.09 * W), h: FONT + 5 });
-    if (areaText) {
-      // On the diagonal of the parallelogram, at the spot nearest its center that is clear of the answer labels and tips.
-      const tw = 7.2 * areaText.textContent.length, th = 16;
-      const clear = ([cx, cy]) => boxes.every((b) => Math.abs(b.cx - cx) >= (b.w + tw) / 2 || Math.abs(b.cy - cy) >= (b.h + th) / 2)
+    const boxes = placeLabelsPlane({ tips, ox, oy, W, H, widths, h: FONT + 5, titles, sel: state.sel, prev: lastBoxes });
+    lastBoxes = boxes;
+    {
+      // On the diagonal of the parallelogram, at the first spot where the whole text box (plus 3 px) lies inside the
+      // parallelogram and clear of the answer labels and tips. Hidden when no spot fits.
+      const tw = textWidths([areaText.textContent], 600)[0] + 6, th = 16 + 6;
+      const inside = (x, y) => {
+        if (Math.abs((pts[1][0] - ox) * (pts[3][1] - oy) - (pts[1][1] - oy) * (pts[3][0] - ox)) < 1e-6) return false;
+        let pos = 0, neg = 0;
+        for (let k = 0; k < 4; k++) {
+          const [ax, ay] = pts[k], [bx, by] = pts[(k + 1) % 4];
+          const c = (bx - ax) * (y - ay) - (by - ay) * (x - ax);
+          if (c > 1e-9) pos++; else if (c < -1e-9) neg++;
+        }
+        return pos === 0 || neg === 0;
+      };
+      const clear = ([cx, cy]) => [[-1, -1], [1, -1], [1, 1], [-1, 1]].every(([sx, sy]) => inside(cx + (sx * tw) / 2, cy + (sy * th) / 2))
+        && boxes.every((b) => Math.abs(b.cx - cx) >= (b.w + tw) / 2 || Math.abs(b.cy - cy) >= (b.h + th) / 2)
         && tips.every((t) => Math.abs(t.x - cx) >= tw / 2 + 9 || Math.abs(t.y - cy) >= th / 2 + 9);
       const spots = [0.5, 0.6, 0.4, 0.7, 0.3, 0.8].map((u) => [ox + (pts[2][0] - ox) * u, oy + (pts[2][1] - oy) * u]);
-      const [cx, cy] = spots.find(clear) || spots[0];
-      areaText.setAttribute('x', cx); areaText.setAttribute('y', cy + 4);
+      const spot = spots.find(clear);
+      if (spot) { areaText.setAttribute('x', spot[0]); areaText.setAttribute('y', spot[1] + 4); } else areaText.remove();
     }
 
     const order = items.map((_, i) => i).sort((a, b) => (state.sel.includes(a) ? 1 : 0) - (state.sel.includes(b) ? 1 : 0));
@@ -162,8 +188,8 @@ export function mount(root) {
         class: 'wv-arrow' + (sel ? ' is-sel' : ''),
         tabindex: 0, role: 'slider', 'data-i': i,
         'aria-label': `${items[i].short}, probability ${pct(items[i].p)}`,
-        'aria-valuemin': A_MIN, 'aria-valuemax': A_MAX, 'aria-valuenow': Math.round(items[i].angle),
-        'aria-valuetext': `${Math.round(items[i].angle)} degrees${sel ? ', selected' : ''}`,
+        'aria-valuemin': 0, 'aria-valuemax': 359, 'aria-valuenow': Math.round(items[i].angle) % 360,
+        'aria-valuetext': `${Math.round(items[i].angle) % 360} degrees${sel ? ', selected' : ''}`,
       });
       g.append(el('line', { class: 'wv-hit', x1: ox, y1: oy, x2: t.x, y2: t.y }));
       g.append(el('line', { class: 'wv-shaft', x1: ox, y1: oy, x2: t.x, y2: t.y }));
@@ -230,9 +256,10 @@ export function mount(root) {
     const r = svg.getBoundingClientRect();
     const x = (e.clientX - r.left) * (geo.W / r.width);
     const y = (e.clientY - r.top) * (geo.H / r.height);
-    return Math.atan2(view.oy - y, x - view.ox) / RAD;
+    const a = Math.atan2(view.oy - y, x - view.ox) / RAD;
+    return ((a % 360) + 360) % 360;
   }
-  function setAngle(i, a) { items[i].angle = Math.min(A_MAX, Math.max(A_MIN, a)); }
+  function setAngle(i, a) { items[i].angle = ((a % 360) + 360) % 360; }
   function onMove(e) {
     if (!drag || e.pointerId !== drag.id) return;
     setAngle(drag.i, pointerAngle(e));
@@ -258,7 +285,7 @@ export function mount(root) {
     renderList();
     tVal.textContent = state.T.toFixed(2);
     slider.setAttribute('aria-valuetext', 'T = ' + state.T.toFixed(2));
-    bDiff.hidden = (() => { const m = mostDifferentPair(items), t = topPair(items, state.T); return m.i === t.i && m.j === t.j; })();
+    bDiff.hidden = (() => { const m = mostDiversePair(items), t = topPair(items, state.T); return m.i === t.i && m.j === t.j; })();
   }
 
   // ---- readout
@@ -270,7 +297,7 @@ export function mount(root) {
     const s2 = sin2(a, b);
     const area = ka * kb * s2;
     const { z } = dppPairs(items, T);
-    const theta = Math.abs(a.angle - b.angle);
+    const theta = foldAngle(a.angle, b.angle);
     readout.textContent = '';
     readout.append(h('div', 'wv-h fig-h', 'Selected pair'));
     const names = h('ul', 'wv-names');
@@ -355,14 +382,14 @@ export function mount(root) {
   slider.addEventListener('input', () => { state.T = sliderToT(+slider.value); update(true); });
   bSame.addEventListener('click', () => { state.sel = [0, 1]; update(true); });
   bTop.addEventListener('click', () => { const t = topPair(items, state.T); state.sel = [t.i, t.j]; update(true); });
-  bDiff.addEventListener('click', () => { const m = mostDifferentPair(items); state.sel = [m.i, m.j]; update(true); });
+  bDiff.addEventListener('click', () => { const m = mostDiversePair(items); state.sel = [m.i, m.j]; update(true); });
   bReset.addEventListener('click', () => {
     resetAngles(); state.T = T_DEFAULT; state.sel = [...DEFAULT_SEL];
     slider.value = String(Math.round(tToSlider(T_DEFAULT)));
     update(true);
   });
 
-  // First-view hint: the Board game tip swings 12 degrees and back, then stops.
+  // First-view hint: the Gift card tip swings 12 degrees and back, then stops.
   const HINT_I = 4;
   function stopHint() { if (hint) { cancelAnimationFrame(hint.raf); items[HINT_I].angle = hint.base; hint = null; update(false); } }
   function playHint() {

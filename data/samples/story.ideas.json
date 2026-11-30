@@ -1,0 +1,1570 @@
+{
+ "prompt": "Write the opening sentence of a short story. Reply with one sentence only.",
+ "ideas": [
+  {
+   "id": "sky",
+   "name": "Sky changes"
+  },
+  {
+   "id": "letter",
+   "name": "Letter"
+  },
+  {
+   "id": "weekday",
+   "name": "Day of the week"
+  },
+  {
+   "id": "wax-seal",
+   "name": "Wax seal"
+  },
+  {
+   "id": "power-out",
+   "name": "Lights or power fail"
+  },
+  {
+   "id": "whisper",
+   "name": "Whisper"
+  },
+  {
+   "id": "stars",
+   "name": "Stars"
+  },
+  {
+   "id": "abandoned",
+   "name": "Abandoned place"
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost"
+  },
+  {
+   "id": "clock",
+   "name": "Clock"
+  },
+  {
+   "id": "madness",
+   "name": "Going mad"
+  },
+  {
+   "id": "storm",
+   "name": "Storm"
+  },
+  {
+   "id": "shadow",
+   "name": "Shadow"
+  },
+  {
+   "id": "end-of-world",
+   "name": "End of the world"
+  },
+  {
+   "id": "message",
+   "name": "Message"
+  },
+  {
+   "id": "silence",
+   "name": "Silence"
+  },
+  {
+   "id": "funeral",
+   "name": "Funeral"
+  },
+  {
+   "id": "trick-of-light",
+   "name": "Trick of the light"
+  },
+  {
+   "id": "midnight",
+   "name": "Midnight"
+  },
+  {
+   "id": "reflection",
+   "name": "Seen in a reflection"
+  },
+  {
+   "id": "wedding-dress",
+   "name": "Wedding dress"
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror"
+  },
+  {
+   "id": "red-coat",
+   "name": "Man in a red coat"
+  },
+  {
+   "id": "book",
+   "name": "Book"
+  },
+  {
+   "id": "journal",
+   "name": "Journal"
+  },
+  {
+   "id": "creature",
+   "name": "Creature"
+  },
+  {
+   "id": "colony",
+   "name": "Colony survivor"
+  },
+  {
+   "id": "library",
+   "name": "Library"
+  }
+ ],
+ "spans": {
+  "The last letter from her father arrived on a Tuesday, sealed with wax that had long since cracked and lost its shape.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned to liquid silver, no one expected the first sign of the end would be a lullaby.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, tucked inside a box filled with nothing but dust and memories.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ]
+  ],
+  "The first time the stars began to whisper, Elara was certain she was going mad.": [
+   [
+    "stars",
+    "stars"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ],
+   [
+    "going mad",
+    "madness"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, sealed with wax that had long since turned to dust.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The old watchtower stood silently against the storm-lit sky, its rusted gates creaking as if whispering secrets to the wind.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, sealed with wax that had long since hardened and cracked.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned the color of rust, Elara knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time the sky turned inside out, Elena was certain it was just a trick of the light.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "trick of the light",
+    "trick-of-light"
+   ]
+  ],
+  "The moment the lights flickered, Clara knew something had shifted in the house that shouldn't have.": [
+   [
+    "lights flickered",
+    "power-out"
+   ]
+  ],
+  "The first time the sky turned to liquid gold, Elara thought it was the beginning of a dream.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time Elara saw the sky split open, she thought it was the beginning of an eclipse.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last message on Clara's phone read, \"I'm sorry,\" and it was the only thing she had to go on.": [
+   [
+    "message",
+    "message"
+   ]
+  ],
+  "The last winter storm had buried the town in silence, but the wind had already begun to whisper secrets through the frozen trees.": [
+   [
+    "storm",
+    "storm"
+   ],
+   [
+    "silence",
+    "silence"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The door creaked open at midnight, revealing a shadow that didn't belong to anyone in the house.": [
+   [
+    "midnight",
+    "midnight"
+   ],
+   [
+    "shadow",
+    "shadow"
+   ]
+  ],
+  "The day the sky turned to liquid mercury, no one remembered to breathe.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last mirror in the abandoned house cracked as soon as she stepped inside.": [
+   [
+    "mirror",
+    "mirror"
+   ],
+   [
+    "abandoned",
+    "abandoned"
+   ]
+  ],
+  "The moment the lights flickered for the first time, Evelyn knew the house had been alive long before she arrived.": [
+   [
+    "lights flickered",
+    "power-out"
+   ]
+  ],
+  "The last message from her brother read, \"They're coming for us.\"": [
+   [
+    "message",
+    "message"
+   ]
+  ],
+  "The only sound in the abandoned house was the creak of the floorboards as the wind found its way through the broken window.": [
+   [
+    "abandoned",
+    "abandoned"
+   ]
+  ],
+  "The first time the sky turned to liquid gold, Lila thought it was the beginning of a new kind of sunrise.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last page of the journal read, *I hope you’re reading this because you’ve already forgotten me.*": [
+   [
+    "journal",
+    "journal"
+   ]
+  ],
+  "The first time the sky turned violet, Elara was certain she had finally gone mad.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "gone mad",
+    "madness"
+   ]
+  ],
+  "The first time Elara saw the sky ripple, she was certain it was a trick of the light—until the stars began to fall.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "trick of the light",
+    "trick-of-light"
+   ],
+   [
+    "stars",
+    "stars"
+   ]
+  ],
+  "The first time she saw the ghost, it was reflected in the window of the abandoned bookstore, its face frozen in a smile that didn't belong to anyone alive.": [
+   [
+    "ghost",
+    "ghost"
+   ],
+   [
+    "reflected",
+    "reflection"
+   ],
+   [
+    "abandoned",
+    "abandoned"
+   ]
+  ],
+  "The day the sky turned violet, everyone forgot how to breathe.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time Elara saw the sky split open, she was certain it was the end of the world.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "end of the world",
+    "end-of-world"
+   ]
+  ],
+  "The first time the stars began to whisper, Elara was certain she had gone mad.": [
+   [
+    "stars",
+    "stars"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ],
+   [
+    "gone mad",
+    "madness"
+   ]
+  ],
+  "The last letter from her father had arrived just as the storm began to tear the roof off their house.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "storm",
+    "storm"
+   ]
+  ],
+  "The day the sky turned the color of bruised fruit, Lira knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned to liquid gold, no one believed it would last past dawn.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time she saw the creature, it was reflected in the window of a diner on a lonely stretch of highway.": [
+   [
+    "creature",
+    "creature"
+   ],
+   [
+    "reflected",
+    "reflection"
+   ]
+  ],
+  "The day the sky turned to ink, no one questioned the silence that followed.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "silence",
+    "silence"
+   ]
+  ],
+  "The day the sky turned the color of rust, Lila knew her grandmother's warnings were more than just old-country superstition.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last message from her brother arrived just as the power failed.": [
+   [
+    "message",
+    "message"
+   ],
+   [
+    "power failed",
+    "power-out"
+   ]
+  ],
+  "The first time Clara heard the whisper in the wind, she thought it was just the sound of the trees mourning the dead.": [
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The day the sky turned the color of rust, Lila knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned to ink, no one believed it would ever return to blue.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned the color of rust, no one thought to ask why.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned the color of rust, Lila knew her life was about to unravel.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time Lila saw the ghost, it was standing in her kitchen, holding her mother's favorite teacup and smiling like it had been waiting for her all along.": [
+   [
+    "ghost",
+    "ghost"
+   ]
+  ],
+  "The day the sky turned to liquid mercury, no one questioned why the stars had stopped shining.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "stars",
+    "stars"
+   ]
+  ],
+  "The last letter from her brother arrived the day after the storm swallowed the coast.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "storm",
+    "storm"
+   ]
+  ],
+  "The only thing more unsettling than the silence in the abandoned house was the sound of her own breathing.": [
+   [
+    "silence",
+    "silence"
+   ],
+   [
+    "abandoned",
+    "abandoned"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, sealed with the same wax that had marked every communication since he disappeared into the war.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The old clock tower struck thirteen, and that's when the sky turned to liquid mercury.": [
+   [
+    "clock tower",
+    "clock"
+   ],
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived the day after the funeral.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "funeral",
+    "funeral"
+   ]
+  ],
+  "The last letter from her brother arrived the day the lights went out.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "lights went out",
+    "power-out"
+   ]
+  ],
+  "The day the sky turned the color of forgotten memories, Lily knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first snowfall of the season blanketed the abandoned amusement park in silence, as if the world had forgotten it existed.": [
+   [
+    "abandoned",
+    "abandoned"
+   ],
+   [
+    "silence",
+    "silence"
+   ]
+  ],
+  "The day the sky turned the color of bruised fruit, no one questioned why the stars had stopped shining.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "stars",
+    "stars"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, sealed with wax that had melted in the July heat.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The old clock in the hallway stopped ticking the night the lights went out.": [
+   [
+    "clock",
+    "clock"
+   ],
+   [
+    "lights went out",
+    "power-out"
+   ]
+  ],
+  "The first time Elara saw the sky crack, she was certain it was a trick of the light—until the stars began to fall.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "trick of the light",
+    "trick-of-light"
+   ],
+   [
+    "stars",
+    "stars"
+   ]
+  ],
+  "The last letter from her sister arrived on a Tuesday, sealed with wax that had cracked in the shape of a weeping willow.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned to liquid silver, no one expected it to be the beginning of the end.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "beginning of the end",
+    "end-of-world"
+   ]
+  ],
+  "The old clock tower chimed midnight, but no one was there to hear it.": [
+   [
+    "clock tower",
+    "clock"
+   ],
+   [
+    "midnight",
+    "midnight"
+   ]
+  ],
+  "The day the sky turned the color of rust, Lira knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The old watchtower stood alone at the edge of the world, its stones whispering secrets to the wind.": [
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The first time Lila saw the ghost, it was wearing her mother's wedding dress.": [
+   [
+    "ghost",
+    "ghost"
+   ],
+   [
+    "wedding dress",
+    "wedding-dress"
+   ]
+  ],
+  "The last letter arrived on a Tuesday, sealed with wax that had long since turned to dust.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned to ash, no one was surprised.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned to liquid gold, no one expected the silence that followed.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "silence",
+    "silence"
+   ]
+  ],
+  "The first time Ellie saw the creature, it was reflected in the shattered window of her grandmother's abandoned house.": [
+   [
+    "creature",
+    "creature"
+   ],
+   [
+    "reflected",
+    "reflection"
+   ],
+   [
+    "abandoned",
+    "abandoned"
+   ]
+  ],
+  "The old clock tower had stopped ticking the day the lights went out.": [
+   [
+    "clock tower",
+    "clock"
+   ],
+   [
+    "lights went out",
+    "power-out"
+   ]
+  ],
+  "The day the sky turned to ash, no one was surprised when the first alien ship appeared over the city.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned the color of rust, no one was surprised when the world stopped working.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "world stopped working",
+    "end-of-world"
+   ]
+  ],
+  "The old clock tower had not chimed in thirty years, but everyone in town still listened for it.": [
+   [
+    "clock tower",
+    "clock"
+   ]
+  ],
+  "The moment the lights went out, Clara knew the nightmare had finally begun.": [
+   [
+    "lights went out",
+    "power-out"
+   ]
+  ],
+  "The day the sky turned the color of rust, no one believed the old man when he said the world was ending.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "world was ending",
+    "end-of-world"
+   ]
+  ],
+  "The day the sky turned the color of old rust, no one thought to look up.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last survivor of the colony stepped off the rusted metal ramp and onto the blood-red dust of Mars, the sun setting behind a skyline of jagged rock and forgotten hope.": [
+   [
+    "colony",
+    "colony"
+   ]
+  ],
+  "The first time Elara saw the sky change colors, she thought it was the dawn of a new world.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time Elara saw the sky change color, she was certain it was the end of the world.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "end of the world",
+    "end-of-world"
+   ]
+  ],
+  "The old clock tower had stopped ticking the day the first ghost was seen in the town square.": [
+   [
+    "clock tower",
+    "clock"
+   ],
+   [
+    "ghost",
+    "ghost"
+   ]
+  ],
+  "The first time she saw the man in the red coat, he was standing in the middle of the road, as if waiting for a world that no longer existed.": [
+   [
+    "red coat",
+    "red-coat"
+   ]
+  ],
+  "The last letter from her father arrived on a Tuesday, sealed with wax that had cracked in the shape of a broken heart.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The last library on Earth closed its doors at midnight, leaving only the whisper of dust and the weight of forgotten knowledge in its hollow halls.": [
+   [
+    "library",
+    "library"
+   ],
+   [
+    "midnight",
+    "midnight"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The first time Elara saw the sky turn to liquid silver, she was certain she'd finally gone mad.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "gone mad",
+    "madness"
+   ]
+  ],
+  "The day the sky turned the color of rust, Lily knew something about the world had shifted forever.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last message from her husband arrived just as the power failed.": [
+   [
+    "message",
+    "message"
+   ],
+   [
+    "power failed",
+    "power-out"
+   ]
+  ],
+  "The first time the sky turned the color of rust, no one thought to look up.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last page of the journal read, *“If you’re reading this, I’m already gone.”*": [
+   [
+    "journal",
+    "journal"
+   ]
+  ],
+  "The day the sky turned the color of bruised plums, Lira knew her mother's disappearance wasn't an accident.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived on a Monday, sealed with wax that had long since turned to dust.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Monday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The last message from her daughter arrived just as the power went out.": [
+   [
+    "message",
+    "message"
+   ],
+   [
+    "power went out",
+    "power-out"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, sealed with wax that had already begun to crack.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned to liquid silver, no one expected the first sign of the end to be a whisper from the past.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The day the sky turned the color of bruised fruit, no one thought to question why.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time Lila saw the sky ripple, she thought it was just the wind playing tricks with her eyes.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time she saw the ghost, it was wearing her mother's wedding dress.": [
+   [
+    "ghost",
+    "ghost"
+   ],
+   [
+    "wedding dress",
+    "wedding-dress"
+   ]
+  ],
+  "The last survivor of the Omega Colony stared at the message from Earth, knowing it was too late for anyone but herself.": [
+   [
+    "Colony",
+    "colony"
+   ],
+   [
+    "message",
+    "message"
+   ]
+  ],
+  "The day the sky turned to ink, nobody thought to look up.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last star blinked out as the sky turned the color of rust.": [
+   [
+    "star",
+    "stars"
+   ],
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time I saw the ghost, it was wearing my mother's wedding dress.": [
+   [
+    "ghost",
+    "ghost"
+   ],
+   [
+    "wedding dress",
+    "wedding-dress"
+   ]
+  ],
+  "The first time Elara saw the sky ripple, she thought it was the beginning of a storm.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "storm",
+    "storm"
+   ]
+  ],
+  "The last library on Earth was a silent cathedral of dust and forgotten words.": [
+   [
+    "library",
+    "library"
+   ]
+  ],
+  "The day the sky turned the color of bruised fruit, Lila knew something about her world was about to change forever.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned to liquid mercury, no one questioned why the moon had stopped shining.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived on a Thursday, sealed with wax that had cracked in the heat of the desert.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Thursday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The old house on Willow Street had been empty for ten years, but on the night of the storm, the lights flickered to life.": [
+   [
+    "old house",
+    "abandoned"
+   ],
+   [
+    "storm",
+    "storm"
+   ],
+   [
+    "lights flickered",
+    "power-out"
+   ]
+  ],
+  "The last letter from her father arrived on a Tuesday, sealed with wax that had long since hardened into a brittle crust.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned the color of bruised fruit, Lila knew her life was about to change forever.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, folded neatly between the pages of a book she hadn't touched in five years.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "book",
+    "book"
+   ]
+  ],
+  "The day the sky turned to ink, no one noticed until the first shadow stepped out of the clouds.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "shadow",
+    "shadow"
+   ]
+  ],
+  "The letter arrived on a Tuesday, sealed with wax that had long since lost its color.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The last letter from her father arrived on a Tuesday, sealed with wax that had already begun to crack.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned the color of bruised fruit, Lila decided to leave the city for good.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, folded neatly between the pages of a book she hadn't touched since before the war.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "book",
+    "book"
+   ]
+  ],
+  "The first time the sky turned to liquid gold, everyone thought it was a trick of the light—until the stars began to fall.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "trick of the light",
+    "trick-of-light"
+   ],
+   [
+    "stars",
+    "stars"
+   ]
+  ],
+  "The last letter from her father arrived on a Tuesday, sealed with wax that had long since turned to dust.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The last letter from her brother arrived the morning after the funeral.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "funeral",
+    "funeral"
+   ]
+  ],
+  "The sky above the abandoned town was the color of rust, and the wind carried the scent of burning memories.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "abandoned",
+    "abandoned"
+   ]
+  ],
+  "The first time the sky turned to ink, Lila was certain she had finally gone mad.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "gone mad",
+    "madness"
+   ]
+  ],
+  "The first time she saw the man in the red coat, he was standing in the middle of the abandoned subway station, holding a lantern that didn’t cast a shadow.": [
+   [
+    "red coat",
+    "red-coat"
+   ],
+   [
+    "abandoned",
+    "abandoned"
+   ],
+   [
+    "shadow",
+    "shadow"
+   ]
+  ],
+  "The moment the clock struck midnight, the mirror in Clara's bedroom began to bleed.": [
+   [
+    "clock",
+    "clock"
+   ],
+   [
+    "midnight",
+    "midnight"
+   ],
+   [
+    "mirror",
+    "mirror"
+   ]
+  ],
+  "The letter arrived on a Tuesday, sealed with wax that had already begun to crack.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The letter arrived on a Tuesday, sealed with wax that had long since turned to dust.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The first time the sky turned to liquid silver, Lira was certain she had finally gone mad.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "gone mad",
+    "madness"
+   ]
+  ],
+  "The first time Elara saw the sky change color, she thought it was just another trick of the dying light.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time the stars blinked out, Lira was certain she had gone mad.": [
+   [
+    "stars",
+    "stars"
+   ],
+   [
+    "gone mad",
+    "madness"
+   ]
+  ],
+  "The first time Lila saw the man in the alley, she was certain she was dreaming.": [],
+  "The moment the last light faded behind the horizon, the shadows began to whisper secrets only the dead could understand.": [
+   [
+    "shadow",
+    "shadow"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The day the sky turned to ink, Lira knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her estranged father arrived on the day the power went out.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "power went out",
+    "power-out"
+   ]
+  ],
+  "The first time Lila heard the whisper in the wind, she thought it was just the sound of her own heartbeat.": [
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The first time she saw the shadow on the wall, she thought it was just her imagination playing tricks in the stillness of the empty house.": [
+   [
+    "shadow",
+    "shadow"
+   ],
+   [
+    "empty house",
+    "abandoned"
+   ]
+  ],
+  "The day the sky turned to liquid silver, no one believed it would change the course of history.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned the color of burnt copper, Lila knew her life was about to change forever.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last of the sun's light faded behind the jagged mountains as Elara stepped into the ruins of the forgotten city.": [
+   [
+    "ruins",
+    "abandoned"
+   ]
+  ],
+  "The first time Lila saw the man in the red coat, she thought he was a figment of her sleep-deprived imagination.": [
+   [
+    "red coat",
+    "red-coat"
+   ]
+  ],
+  "The day the sky turned violet, no one believed it would be the last they saw of the sun.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The first time she saw the ghost, it was wearing her mother's favorite sweater.": [
+   [
+    "ghost",
+    "ghost"
+   ]
+  ],
+  "The last letter from her brother arrived the day the sky turned the color of rust.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned the color of rust, everyone forgot how to breathe.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, sealed with wax that had long since melted in the July heat.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "wax",
+    "wax-seal"
+   ]
+  ],
+  "The day the sky turned to ink, Lila knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The sky was a deep shade of violet, as if the day had been crushed beneath the weight of an unspoken secret.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned to liquid amber, no one believed it would change the world.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned gold, no one noticed the silence that followed.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "silence",
+    "silence"
+   ]
+  ],
+  "The first time the stars began to whisper, Elara thought she was going mad.": [
+   [
+    "stars",
+    "stars"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ],
+   [
+    "going mad",
+    "madness"
+   ]
+  ],
+  "The first time Elara saw the ghost, it was reflected in the glass of her grandmother's antique vanity mirror.": [
+   [
+    "ghost",
+    "ghost"
+   ],
+   [
+    "reflected",
+    "reflection"
+   ],
+   [
+    "mirror",
+    "mirror"
+   ]
+  ],
+  "The day the sky turned to liquid silver, no one believed it was anything more than a storm.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "storm",
+    "storm"
+   ]
+  ],
+  "The old clock tower had stopped ticking the day the first shadow walked among them.": [
+   [
+    "clock tower",
+    "clock"
+   ],
+   [
+    "shadow",
+    "shadow"
+   ]
+  ],
+  "The moment the lights flickered out, Clara knew she was never going to see her brother again.": [
+   [
+    "lights flickered out",
+    "power-out"
+   ]
+  ],
+  "The first time she saw the sky split open, she thought it was the end of the world.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "end of the world",
+    "end-of-world"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, tucked inside a hollowed-out book he’d once claimed was cursed.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ],
+   [
+    "book",
+    "book"
+   ]
+  ],
+  "The last letter from her brother arrived in a sealed envelope, unsigned and stamped with a foreign postmark.": [
+   [
+    "letter",
+    "letter"
+   ]
+  ],
+  "The clock struck thirteen, but no one noticed because the power had gone out hours ago.": [
+   [
+    "clock",
+    "clock"
+   ],
+   [
+    "power had gone out",
+    "power-out"
+   ]
+  ],
+  "The first time Elara saw the sky turn to liquid gold, she knew her life would never be the same.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The moment the lights went out, Lily knew she wasn't in her bedroom anymore.": [
+   [
+    "lights went out",
+    "power-out"
+   ]
+  ],
+  "The moment the lights flickered, Clara knew something was terribly wrong.": [
+   [
+    "lights flickered",
+    "power-out"
+   ]
+  ],
+  "The first time the sky turned the color of bruised fruit, Ellie knew something was terribly wrong.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned to ink, no one questioned why the stars had begun to whisper.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "stars",
+    "stars"
+   ],
+   [
+    "whisper",
+    "whisper"
+   ]
+  ],
+  "The first time Elara saw the sky change color, she thought it was the dawn of a new world.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The day the sky turned to liquid mercury, no one thought to check the weather forecast.": [
+   [
+    "sky",
+    "sky"
+   ]
+  ],
+  "The last letter from her brother arrived on a Tuesday, stamped with the ink of a long-dead country.": [
+   [
+    "letter",
+    "letter"
+   ],
+   [
+    "Tuesday",
+    "weekday"
+   ]
+  ],
+  "The day the sky turned to ink, no one noticed the first shadow slipping through the cracks of the world.": [
+   [
+    "sky",
+    "sky"
+   ],
+   [
+    "shadow",
+    "shadow"
+   ]
+  ]
+ }
+}

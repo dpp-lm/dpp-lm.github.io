@@ -1,0 +1,1103 @@
+{
+ "prompt": "Suggest a birthday gift for a friend, in one sentence.",
+ "ideas": [
+  {
+   "id": "memories",
+   "name": "Memories and moments"
+  },
+  {
+   "id": "photo-album",
+   "name": "Photo album or book"
+  },
+  {
+   "id": "inside-jokes",
+   "name": "Inside jokes"
+  },
+  {
+   "id": "note",
+   "name": "Note, message, or letter"
+  },
+  {
+   "id": "photo-frame",
+   "name": "Photo frame"
+  },
+  {
+   "id": "plant",
+   "name": "Plant"
+  },
+  {
+   "id": "collage",
+   "name": "Collage"
+  },
+  {
+   "id": "coffee",
+   "name": "Coffee or café"
+  },
+  {
+   "id": "mug",
+   "name": "Mug"
+  },
+  {
+   "id": "journal",
+   "name": "Journal"
+  },
+  {
+   "id": "gift-card",
+   "name": "Gift card"
+  },
+  {
+   "id": "puzzle",
+   "name": "Puzzle"
+  },
+  {
+   "id": "star-map",
+   "name": "Star map"
+  },
+  {
+   "id": "card",
+   "name": "Handmade card"
+  },
+  {
+   "id": "jewelry",
+   "name": "Jewelry"
+  },
+  {
+   "id": "art",
+   "name": "Custom art"
+  },
+  {
+   "id": "gift-basket",
+   "name": "Gift basket"
+  },
+  {
+   "id": "snacks",
+   "name": "Snacks"
+  },
+  {
+   "id": "getaway",
+   "name": "Weekend getaway"
+  },
+  {
+   "id": "gift-box",
+   "name": "Gift box"
+  },
+  {
+   "id": "hobby",
+   "name": "Favorite hobby"
+  }
+ ],
+ "spans": {
+  "A personalized photo book filled with inside jokes and memories from your time together would make a heartfelt and unforgettable birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories of your friendship would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with memories of you both is a heartfelt and meaningful birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with inside jokes and memorable moments from your friendship would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with memories of your time together would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories of your time together would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with memorable moments from your friendship would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories from your time together would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with memories from your time together would make a heartfelt and memorable birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memorable moments from your friendship would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories of your time together would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and memorable moments from your friendship would make a heartfelt and unique birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with unforgettable memories from your time together would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with memories of your time together would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with inside jokes and memorable moments from your friendship would make a heartfelt and unique birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories from your time together would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with shared memories and heartfelt notes would make a meaningful and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "notes",
+    "note"
+   ]
+  ],
+  "A personalized photo book filled with memories from your time together would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo mug with a heartfelt message and your friend's favorite photo would make a warm and memorable birthday gift.": [
+   [
+    "photo mug",
+    "mug"
+   ],
+   [
+    "message",
+    "note"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and shared memories would make a heartfelt and unique birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized star map showing the night sky on your friend's birthday, framed and accompanied by a heartfelt note, would make a unique and memorable gift.": [
+   [
+    "star map",
+    "star-map"
+   ],
+   [
+    "note",
+    "note"
+   ]
+  ],
+  "A personalized photo album filled with cherished memories and heartfelt notes would make a wonderful and heartfelt birthday gift for your friend.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "notes",
+    "note"
+   ]
+  ],
+  "A personalized photo frame with a collage of your favorite memories together would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "collage",
+    "collage"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with memories you've shared is a heartfelt and lasting birthday gift for your friend.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized engraved journal with a heartfelt note and a favorite photo would make a meaningful and memorable birthday gift.": [
+   [
+    "journal",
+    "journal"
+   ],
+   [
+    "note",
+    "note"
+   ]
+  ],
+  "A personalized engraved journal with a heartfelt letter inside would make a meaningful and lasting birthday gift for your friend.": [
+   [
+    "journal",
+    "journal"
+   ],
+   [
+    "letter",
+    "note"
+   ]
+  ],
+  "A personalized photo frame with a heartfelt note and a small plant to symbolize growth and cherished memories.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "note",
+    "note"
+   ],
+   [
+    "plant",
+    "plant"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and shared memories would make a heartfelt and unique birthday gift for your friend.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories you've shared, along with a heartfelt letter and a gift card for their favorite coffee shop.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "letter",
+    "note"
+   ],
+   [
+    "gift card",
+    "gift-card"
+   ],
+   [
+    "coffee",
+    "coffee"
+   ]
+  ],
+  "A personalized photo frame with a heartfelt note and a small plant to symbolize growth and lasting memories.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "note",
+    "note"
+   ],
+   [
+    "plant",
+    "plant"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories from your time together would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with memories of your time together would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo mug with a heartfelt message and a touch of their favorite hobby would make a thoughtful and memorable birthday gift.": [
+   [
+    "photo mug",
+    "mug"
+   ],
+   [
+    "message",
+    "note"
+   ],
+   [
+    "hobby",
+    "hobby"
+   ]
+  ],
+  "A personalized photo frame with a heartfelt note and a gift card to their favorite café would make a wonderful and thoughtful birthday gift.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "note",
+    "note"
+   ],
+   [
+    "gift card",
+    "gift-card"
+   ],
+   [
+    "café",
+    "coffee"
+   ]
+  ],
+  "A personalized star map showing the night sky on your friend's birthday, along with a heartfelt letter, would make a unique and memorable gift.": [
+   [
+    "star map",
+    "star-map"
+   ],
+   [
+    "letter",
+    "note"
+   ]
+  ],
+  "A personalized photo book filled with memories of your friendship would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with cherished memories and heartfelt messages would make a meaningful and unforgettable birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "messages",
+    "note"
+   ]
+  ],
+  "A personalized puzzle with a photo of you two and a heartfelt message would make a cherished and unique birthday gift.": [
+   [
+    "puzzle",
+    "puzzle"
+   ],
+   [
+    "message",
+    "note"
+   ]
+  ],
+  "A personalized photo album filled with memories of your time together would make a heartfelt and unique birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories you've shared, along with a heartfelt letter, would make a meaningful and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "letter",
+    "note"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and memorable moments from your friendship would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized piece of jewelry with their name or a meaningful date engraved on it would make a thoughtful and lasting birthday gift.": [
+   [
+    "jewelry",
+    "jewelry"
+   ]
+  ],
+  "A personalized photo book filled with memories from your time together would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with shared memories would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with cherished memories and hand-written notes would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "notes",
+    "note"
+   ]
+  ],
+  "A personalized photo frame with a heartfelt note and a cozy mug makes for a warm and thoughtful birthday gift.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "note",
+    "note"
+   ],
+   [
+    "cozy mug",
+    "mug"
+   ]
+  ],
+  "A personalized photo album filled with memories of your time together would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A custom piece of art featuring your friend's favorite quote or inside joke, wrapped in a handmade card with a heartfelt note.": [
+   [
+    "piece of art",
+    "art"
+   ],
+   [
+    "inside joke",
+    "inside-jokes"
+   ],
+   [
+    "handmade card",
+    "card"
+   ],
+   [
+    "note",
+    "note"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and memories from your time together would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memorable moments from your friendship would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with shared memories and heartfelt notes would make a wonderful and heartfelt birthday gift for your friend.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "notes",
+    "note"
+   ]
+  ],
+  "A personalized photo book filled withinside memories of your friendship would make a heartfelt and memorable birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A custom illustrated birthday card with a heartfelt note and a small gift card for their favorite coffee or dessert would make a thoughtful and personal present.": [
+   [
+    "illustrated birthday card",
+    "card"
+   ],
+   [
+    "note",
+    "note"
+   ],
+   [
+    "gift card",
+    "gift-card"
+   ],
+   [
+    "coffee",
+    "coffee"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and memories from your time together would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with inside jokes and memorable moments from your friendship would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo frame with a collage of memorable moments you've shared would make a heartfelt and meaningful birthday gift.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "collage",
+    "collage"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and memories from your time together would make a heartfelt and unforgettable birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with shared memories and heartfelt notes would make a wonderful and meaningful birthday gift for your friend.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "notes",
+    "note"
+   ]
+  ],
+  "A personalized photo book filled with cherished memories and hand-written notes would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "notes",
+    "note"
+   ]
+  ],
+  "A personalized photo book filled with inside jokes and memories from your time together would make a heartfelt and unique birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with cherished memories and a heartfelt letter will make their birthday extra special.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "letter",
+    "note"
+   ]
+  ],
+  "A personalized puzzle with a photo of you and your friend, along with a heartfelt message, would make a unique and cherished birthday gift.": [
+   [
+    "puzzle",
+    "puzzle"
+   ],
+   [
+    "message",
+    "note"
+   ]
+  ],
+  "A personalized photo book filled with memories of your time together would make a heartfelt and unforgettable birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with inside jokes and memories from your friendship would make a heartfelt and unique birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo frame with a collage of memorable moments from your friendship would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "collage",
+    "collage"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memorable moments from your friendship, wrapped in a custom-designed gift box with a heartfelt handwritten note inside.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ],
+   [
+    "gift box",
+    "gift-box"
+   ],
+   [
+    "note",
+    "note"
+   ]
+  ],
+  "A personalized engraved journal with a heartfelt note and a gift card to their favorite coffee shop would make a thoughtful and memorable birthday gift.": [
+   [
+    "journal",
+    "journal"
+   ],
+   [
+    "note",
+    "note"
+   ],
+   [
+    "gift card",
+    "gift-card"
+   ],
+   [
+    "coffee",
+    "coffee"
+   ]
+  ],
+  "A personalized photo book filled with inside jokes and shared memories would make a heartfelt and memorable birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with cherished memories and inside jokes makes for a heartfelt and meaningful birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and memories from your friendship would make a heartfelt and cherished birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with candid memories of you two, along with a handwritten letter expressing your gratitude and friendship.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ],
+   [
+    "letter",
+    "note"
+   ]
+  ],
+  "A personalized photo album filled with memories from your friendship would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo book filled with shared memories would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo book",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized puzzle with a photo of you and your friend, along with a heartfelt note, would make a thoughtful and memorable birthday gift.": [
+   [
+    "puzzle",
+    "puzzle"
+   ],
+   [
+    "note",
+    "note"
+   ]
+  ],
+  "A thoughtfully curated gift basket with their favorite snacks, a personalized journal, and a spontaneous weekend getaway voucher would make for a memorable birthday surprise.": [
+   [
+    "gift basket",
+    "gift-basket"
+   ],
+   [
+    "snacks",
+    "snacks"
+   ],
+   [
+    "journal",
+    "journal"
+   ],
+   [
+    "weekend getaway",
+    "getaway"
+   ]
+  ],
+  "A personalized photo album filled with inside jokes and memorable moments from your friendship would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "inside jokes",
+    "inside-jokes"
+   ],
+   [
+    "memorable moments",
+    "memories"
+   ]
+  ],
+  "A personalized photo album filled with memories of your time together would make a heartfelt and cherishable birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo mug with a heartfelt message and your friend's favorite coffee blend would make a warm and thoughtful birthday gift.": [
+   [
+    "photo mug",
+    "mug"
+   ],
+   [
+    "message",
+    "note"
+   ],
+   [
+    "coffee",
+    "coffee"
+   ]
+  ],
+  "A personalized photo frame with a heartfelt letter and a small plant to symbolize growth and lasting memories.": [
+   [
+    "photo frame",
+    "photo-frame"
+   ],
+   [
+    "letter",
+    "note"
+   ],
+   [
+    "plant",
+    "plant"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ],
+  "A personalized photo album with memories from your time together would make a heartfelt and lasting birthday gift.": [
+   [
+    "photo album",
+    "photo-album"
+   ],
+   [
+    "memories",
+    "memories"
+   ]
+  ]
+ }
+}

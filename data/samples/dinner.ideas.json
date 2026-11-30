@@ -1,0 +1,3321 @@
+{
+ "prompt": "Suggest something to cook for dinner tonight, in one sentence.",
+ "ideas": [
+  {
+   "id": "lemon",
+   "name": "Lemon herb or garlic"
+  },
+  {
+   "id": "shrimp",
+   "name": "Shrimp"
+  },
+  {
+   "id": "one-pan",
+   "name": "One-pan"
+  },
+  {
+   "id": "garlic-butter",
+   "name": "Garlic butter"
+  },
+  {
+   "id": "chicken",
+   "name": "Chicken"
+  },
+  {
+   "id": "rice",
+   "name": "Rice"
+  },
+  {
+   "id": "roasted-vegetables",
+   "name": "Roasted vegetables"
+  },
+  {
+   "id": "asparagus",
+   "name": "Asparagus"
+  },
+  {
+   "id": "salmon",
+   "name": "Salmon"
+  },
+  {
+   "id": "stir-fry",
+   "name": "Stir-fry"
+  },
+  {
+   "id": "quinoa",
+   "name": "Quinoa"
+  },
+  {
+   "id": "mashed-potatoes",
+   "name": "Mashed potatoes"
+  },
+  {
+   "id": "pasta",
+   "name": "Pasta"
+  },
+  {
+   "id": "broccoli",
+   "name": "Broccoli"
+  },
+  {
+   "id": "crusty-bread",
+   "name": "Crusty bread"
+  },
+  {
+   "id": "cherry-tomatoes",
+   "name": "Cherry tomatoes"
+  },
+  {
+   "id": "zucchini-noodles",
+   "name": "Zucchini noodles"
+  },
+  {
+   "id": "teriyaki",
+   "name": "Teriyaki"
+  },
+  {
+   "id": "tofu",
+   "name": "Tofu"
+  },
+  {
+   "id": "wrap",
+   "name": "Wrap"
+  },
+  {
+   "id": "risotto",
+   "name": "Risotto"
+  },
+  {
+   "id": "skillet",
+   "name": "Skillet"
+  }
+ ],
+ "spans": {
+  "Try making garlic shrimp and veggie stir-fry with brown rice for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter salmon with asparagus and quinoa for a quick, healthy, and delicious dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a quick and tasty lemon herb baked chicken with roasted vegetables for a healthy and satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making garlic butter shrimp with roasted vegetables and a side of crusty bread for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp and veggie stir-fry with quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making garlic butter shrimp and asparagus with a side of rice for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and delicious lemon garlic shrimp pasta with cherry tomatoes and fresh basil.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making a one-pan lemon herb chicken with roasted vegetables for a quick, flavorful, and healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making lemon garlic shrimp with steamed broccoli and rice for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "rice",
+    "rice"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a quick and flavorful lemon herb baked chicken with roasted vegetables for a healthy and satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a cozy one-pan lemon garlic butter shrimp and veggie stir-fry with rice for a quick and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a flavorful one-pan lemon garlic shrimp and asparagus with quinoa for a quick, healthy, and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a one-pan garlic butter salmon with asparagus and lemon for a quick, flavorful, and healthy dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making lemon herb baked chicken with roasted vegetables for a fresh and flavorful dinner tonight.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a quick and flavorful lemon herb baked chicken with roasted vegetables for a light yet satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp and vegetable stir-fry for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ]
+  ],
+  "Try making a one-pan lemon herb salmon with roasted asparagus and garlic mashed potatoes for a quick and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp and veggie dish for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ]
+  ],
+  "Try making lemon garlic shrimp with roasted vegetables and a side of quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a quick and tasty lemon garlic shrimp with zucchini noodles for a healthy and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "zucchini noodles",
+    "zucchini-noodles"
+   ]
+  ],
+  "Try making teriyaki salmon with steamed rice and stir-fried vegetables for a quick and delicious dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "stir-fried",
+    "stir-fry"
+   ],
+   [
+    "teriyaki",
+    "teriyaki"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and herbs, served over a bed of steamed rice or crusty bread.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a zesty lemon herb grilled salmon with quinoa and steamed green beans for a light yet flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon garlic salmon with roasted asparagus and quinoa.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a quick and flavorful lemon garlic shrimp pasta with steamed broccoli for a light yet satisfying dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making lemon herb baked chicken with garlic mashed potatoes and steamed green beans for a simple yet delicious dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a quick and delicious lemon herb baked chicken with roasted vegetables and quinoa for a healthy and satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a quick and flavorful lemon herb baked chicken with steamed vegetables and garlic rice.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan garlic butter shrimp and veggie stir-fry with a side of brown rice for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making garlic butter shrimp with steamed vegetables and rice for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and delicious lemon herbed chicken with roasted vegetables and quinoa for a healthy and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herbed",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making garlic butter shrimp with zucchini noodles for a quick, healthy, and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "zucchini noodles",
+    "zucchini-noodles"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp and veggie stir-fry for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ]
+  ],
+  "Try making a quick and flavorful lemon-herb baked chicken with roasted vegetables and a side of garlic mashed potatoes.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon-herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a quick and delicious lemon garlic shrimp pasta with steamed broccoli for a refreshing and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and herbs, served over a bed of steamed broccoli and quinoa for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a one-pan lemon herb chicken with roasted vegetables for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon garlic shrimp with asparagus and cherry tomatoes.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making a spicy salmon avocado wrap with a side of quinoa and roasted vegetables for a healthy and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "wrap",
+    "wrap"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and herbs, served over a bed of steamed broccoli and jasmine rice.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "rice",
+    "rice"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a quick and delicious lemon garlic shrimp pasta with fresh herbs and a sprinkle of Parmesan.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic butter salmon with roasted asparagus and mashed sweet potatoes for a flavorful and comforting dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "mashed sweet potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter salmon with asparagus and rice — it's quick, healthy, and full of flavor.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making garlic shrimp and veggie stir-fry with rice for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and flavorful lemon herb baked chicken with roasted vegetables for a wholesome and satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a hearty teriyaki salmon with steamed jasmine rice and sautéed bok choy for a quick and delicious dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "teriyaki",
+    "teriyaki"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and delicious lemon garlic shrimp with olive oil, served over steamed rice or crusty bread.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a herbed lemon garlic shrimp with steamed asparagus and quinoa for a fresh and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "herbed lemon garlic",
+    "lemon"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making lemon herb baked chicken with roasted vegetables and garlic mashed potatoes for a flavorful and comforting dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a one-pan lemon herb baked chicken with roasted vegetables for a quick, flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon garlic shrimp with zucchini and cherry tomatoes.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making a quick and delicious lemon garlic shrimp with zucchini noodles for a light yet satisfying dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "zucchini noodles",
+    "zucchini-noodles"
+   ]
+  ],
+  "Try making a one-pan garlic butter shrimp and vegetable stir-fry with quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making garlic butter shrimp with rice and steamed broccoli for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "rice",
+    "rice"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter chicken with roasted vegetables for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon garlic shrimp with asparagus and wild rice.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic grilled salmon with asparagus and brown rice for a quick, healthy, and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan garlic butter salmon with asparagus and lemon for a quick, healthy, and delicious dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic shrimp and veggie stir-fry with quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and herbs, served over rice or crusty bread for a quick and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter shrimp with seasonal veggies — it's quick, flavorful, and perfect for a cozy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ]
+  ],
+  "Try making a quick and flavorful lemon herb salmon with roasted asparagus and garlic mashed potatoes.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a savory chicken and vegetable stir-fry with soy sauce, garlic, and ginger for a quick and healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp and veggie stir-fry for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ]
+  ],
+  "Try making a one-pan lemon garlic chicken with asparagus and baby potatoes for a quick, flavorful, and healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making lemon herb baked chicken with roasted vegetables and quinoa for a light yet satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a creamy garlic shrimp pasta with cherry tomatoes and fresh basil for a quick and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic shrimp and veggie stir-fry with brown rice for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making lemon herb baked chicken with roasted vegetables and a side of quinoa for a healthy and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a zesty lemon herb grilled salmon with garlic mashed potatoes and steamed asparagus for a quick and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a quick and delicious lemon herb chicken with roasted vegetables and a side of quinoa.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a quick and delicious lemon garlic shrimp with zucchini noodles and a drizzle of olive oil for a fresh, healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "zucchini noodles",
+    "zucchini-noodles"
+   ]
+  ],
+  "Try making a quick and delicious lemon herb baked chicken with roasted vegetables and quinoa for a healthy and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a quick and delicious lemon herb chicken with roasted vegetables and quinoa for a healthy and satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a one-pan lemon garlic chicken with roasted vegetables for a quick, flavorful, and healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic butter chicken with roasted vegetables and wild rice for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a hearty one-pan lemon herb chicken with roasted vegetables and wild rice for a flavorful and healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a creamy garlic shrimp and spinach pasta with a sprinkle of Parmesan for a quick and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ]
+  ],
+  "Try making a creamy garlic shrimp and spinach risotto with a side of crusty bread.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "risotto",
+    "risotto"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ]
+  ],
+  "Try making lemon garlic baked chicken with steamed vegetables and quinoa for a quick, healthy, and delicious dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a one-pan lemon garlic roasted chicken with seasonal vegetables for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ]
+  ],
+  "Try making a quick and flavorful lemon garlic shrimp with zucchini noodles for a light yet satisfying dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "zucchini noodles",
+    "zucchini-noodles"
+   ]
+  ],
+  "Try making garlic butter shrimp with roasted vegetables and a side of rice for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and tasty stir-fry with tofu, mixed vegetables, and a garlic-ginger sauce, served over brown rice.": [
+   [
+    "tofu",
+    "tofu"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a hearty one-pan lemon herb chicken with asparagus and garlic potatoes for a quick and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a quick and flavorful lemon garlic shrimp with roasted vegetables and quinoa for a healthy and satisfying dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic salmon with roasted asparagus and quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a spicy shrimp and vegetable stir-fry with a side of steamed brown rice for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon herb salmon with asparagus and garlic potatoes for a quick, flavorful, and healthy dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp with roasted vegetables for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making lemon garlic shrimp with roasted asparagus and garlic mashed potatoes for a quick, flavorful, and balanced dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making lemon herb chicken with garlic mashed potatoes and steamed green beans for a simple yet flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a one-pan lemon garlic salmon with asparagus and cherry tomatoes — quick, healthy, and full of flavor.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and parsley for a quick, delicious, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp and vegetable stir-fry with quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a hearty tomato-basil pasta with garlic and olive oil for a quick, flavorful dinner.": [
+   [
+    "pasta",
+    "pasta"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and herbs, served over a fresh green salad and crusty bread.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic butter salmon with roasted asparagus and garlic mashed potatoes.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a zesty lemon herb chicken with roasted vegetables and quinoa for a fresh and healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making garlic butter shrimp with roasted vegetables and a side of crusty bread for a quick and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic butter salmon with asparagus and wild rice for a quick, flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan garlic butter shrimp with asparagus and rice.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a hearty one-pan lemon-herb baked chicken with roasted vegetables and garlic mashed potatoes for a comforting and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon-herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon garlic shrimp with roasted vegetables.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a creamy lemon garlic shrimp pasta with steamed broccoli for a quick and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a creamy garlic shrimp and spinach pasta with a sprinkle of Parmesan for a quick and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ]
+  ],
+  "Try making a one-pan lemon herb chicken with roasted vegetables for a quick and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter shrimp with asparagus and toss with ripe cherry tomatoes and herbs for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making garlic butter shrimp with roasted vegetables and a side of jasmine rice for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and tasty lemon garlic shrimp pasta with fresh herbs and a sprinkle of Parmesan.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ]
+  ],
+  "Try making a garlic shrimp and vegetable stir-fry with brown rice for a quick, healthy, and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a creamy lemon garlic shrimp pasta with steamed broccoli for a quick and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a one-pan lemon garlic shrimp and asparagus sheet pan dinner — it's quick, healthy, and full of flavor.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and herbs, served over a bed of steamed jasmine rice.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan garlic butter salmon with asparagus and lemon, it’s quick, healthy, and full of flavor.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making garlic butter shrimp with sautéed spinach and a side of crusty bread for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and parsley for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ]
+  ],
+  "Try making a one-pan garlic butter shrimp and veggie stir-fry with rice for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making garlic butter shrimp with roasted asparagus and wild rice for a flavorful and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic herb chicken with roasted vegetables for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a quick and flavorful lemon herb chicken with garlic mashed potatoes and steamed broccoli.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon rice and steamed broccoli for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "rice",
+    "rice"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon herb chicken with roasted vegetables for an easy, healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic shrimp and veggie dish with whole grain rice for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter salmon with asparagus and rice — it's quick, flavorful, and easy to clean up.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter salmon with roasted asparagus and quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a hearty one-pan lemon herb chicken with roasted vegetables and garlic mashed potatoes for a flavorful and comforting dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a zesty lemon herb roasted chicken with garlic mashed potatoes and steamed green beans for a comforting and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon garlic salmon with steamed vegetables and quinoa.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic shrimp and veggie stir-fry with rice for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a creamy garlic shrimp and spinach pasta with a side of crusty bread for a quick and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ]
+  ],
+  "Try making garlic butter shrimp with rice and steamed broccoli for a quick, flavorful, and balanced dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "rice",
+    "rice"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter salmon with asparagus and garlic mashed potatoes for a flavorful and easy dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter salmon with asparagus and sweet potatoes for a quick, healthy, and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making garlic shrimp and veggie stir-fry with rice — quick, tasty, and packed with flavor!": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and flavorful lemon herb baked chicken with roasted vegetables and quinoa for a healthy and satisfying dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a garlic butter shrimp and veggie stir-fry with a side of jasmine rice for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon herb chicken with roasted vegetables and garlic mashed potatoes for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a spicy lemon garlic shrimp pasta with a side of steamed broccoli for a quick and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a one-pan garlic butter shrimp and asparagus with lemon rice for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and delicious teriyaki salmon with steamed jasmine rice and roasted asparagus.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "teriyaki",
+    "teriyaki"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan garlic butter salmon with asparagus and lemon for a quick, healthy, and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making蒜香黄油虾 (garlic butter shrimp) with a side of steamed rice and roasted vegetables for a quick and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a creamy lemon garlic shrimp pasta with a side of steamed broccoli for a quick and delicious dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a quick and flavorful one-pan lemon garlic chicken with asparagus and cherry tomatoes.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making a spicy stir-fry with tofu, mixed vegetables, and a kick of chili garlic sauce, served over steamed jasmine rice.": [
+   [
+    "tofu",
+    "tofu"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making lemon herb baked chicken with garlic mashed potatoes and steamed asparagus for a simple yet delicious dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic butter chicken with asparagus and wild rice for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter salmon with asparagus and wild rice for a quick, healthy, and flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan garlic lemon herb chicken with seasonal veggies — it's quick, flavorful, and perfect for a cozy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "garlic lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ]
+  ],
+  "Try making a one-pan garlic butter salmon with roasted asparagus and mashed potatoes for a quick, flavorful dinner.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a quick and flavorful lemon-herb baked salmon with roasted asparagus and garlic mashed potatoes.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon-herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a quick and tasty lemon herb baked chicken with roasted vegetables and a side of garlic mashed potatoes.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a zesty lemon herb chicken with roasted vegetables and quinoa for a quick, healthy, and flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a one-pan garlic herb chicken with roasted vegetables for a flavorful and easy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a creamy garlic shrimp and vegetable stir-fry with rice for a quick, delicious, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan garlic butter shrimp and veggie stir-fry with rice for a quick, flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making garlic butter shrimp with lemon and herbs served over steamed rice or crusty bread.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "crusty bread",
+    "crusty-bread"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a stir-fried rainbow vegetable medley with tofu, garlic, and soy sauce for a quick, healthy, and colorful dinner.": [
+   [
+    "tofu",
+    "tofu"
+   ],
+   [
+    "stir-fried",
+    "stir-fry"
+   ]
+  ],
+  "Try making a spicy garlic shrimp stir-fry with snap peas, bell peppers, and a squeeze of lime for a quick and flavorful dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ]
+  ],
+  "Try making a quick and tasty garlic butter shrimp pasta with a side of steamed vegetables for a comforting dinner tonight.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ]
+  ],
+  "Try making a quick and delicious lemon herb grilled salmon with roasted asparagus and garlic mashed potatoes.": [
+   [
+    "salmon",
+    "salmon"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a one-pan lemon garlic herb chicken with asparagus and cherry tomatoes — it’s quick, healthy, and full of flavor.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "cherry tomatoes",
+    "cherry-tomatoes"
+   ]
+  ],
+  "Try making a quick and flavorful lemon garlic shrimp pasta with a side of steamed broccoli.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "pasta",
+    "pasta"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "broccoli",
+    "broccoli"
+   ]
+  ],
+  "Try making a flavorful one-pan garlic shrimp and vegetable stir-fry with rice for a quick and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a flavorful one-pan lemon garlic shrimp and veggie stir-fry with rice for an easy, healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a hearty one-pan lemon herb chicken with roasted vegetables and quinoa for a quick, flavorful dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ],
+  "Try making a hearty one-pan lemon herb chicken with asparagus and garlic mashed potatoes for a flavorful and comforting dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ]
+  ],
+  "Try making a quick and flavorful teriyaki chicken stir-fry with mixed vegetables and rice.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "teriyaki",
+    "teriyaki"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a one-pan lemon garlic butter chicken with asparagus and wild rice for a quick, flavorful, and healthy dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "lemon",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "asparagus",
+    "asparagus"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a flavorful one-pan lemon garlic shrimp and veggie stir-fry with rice for a quick and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making a quick and tasty teriyaki chicken stir-fry with mixed vegetables and rice.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "stir-fry",
+    "stir-fry"
+   ],
+   [
+    "teriyaki",
+    "teriyaki"
+   ],
+   [
+    "rice",
+    "rice"
+   ]
+  ],
+  "Try making garlic butter shrimp with roasted vegetables for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "garlic butter",
+    "garlic-butter"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ]
+  ],
+  "Try making a zesty lemon herb chicken with roasted vegetables and garlic mashed potatoes for a flavorful and comforting dinner.": [
+   [
+    "chicken",
+    "chicken"
+   ],
+   [
+    "lemon herb",
+    "lemon"
+   ],
+   [
+    "roasted vegetables",
+    "roasted-vegetables"
+   ],
+   [
+    "mashed potatoes",
+    "mashed-potatoes"
+   ]
+  ],
+  "Try making a hearty one-pan lemon garlic shrimp and veggie skillet with quinoa for a quick, flavorful, and healthy dinner.": [
+   [
+    "shrimp",
+    "shrimp"
+   ],
+   [
+    "skillet",
+    "skillet"
+   ],
+   [
+    "lemon garlic",
+    "lemon"
+   ],
+   [
+    "one-pan",
+    "one-pan"
+   ],
+   [
+    "quinoa",
+    "quinoa"
+   ]
+  ]
+ }
+}

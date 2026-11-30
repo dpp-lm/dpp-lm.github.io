@@ -1,6 +1,6 @@
 // Page shell: widget mounting, math, copy button, nav highlight, theme toggle.
 
-function mountWidget(el) {
+export function mountWidget(el) {
   if (el.dataset.mounted) return Promise.resolve();
   el.dataset.mounted = '1';
   const name = el.dataset.widget;
@@ -23,7 +23,7 @@ const later = (fn) => ('requestIdleCallback' in window
   : setTimeout(fn, 30));
 
 function initWidgets() {
-  const all = [...document.querySelectorAll('.widget[data-widget]')];
+  const all = [...document.querySelectorAll('.widget[data-widget]:not([data-lazy])')];
   const hero = all.filter((e) => e.dataset.widget === 'hero');
   const rest = all.filter((e) => e.dataset.widget !== 'hero');
   let touched = false;
@@ -129,6 +129,27 @@ function initTheme() {
   apply();
 }
 
+window.mountWidget = mountWidget;
+function initDialog() {
+  const d = document.getElementById('toy-dialog');
+  if (!d) return;
+  d.querySelector('.toy-close').addEventListener('click', () => d.close());
+  d.addEventListener('click', (e) => {
+    if (e.target !== d) return;
+    const r = d.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close();
+  });
+}
+initDialog();
+function initMore() {
+  for (const d of document.querySelectorAll('details.more')) {
+    d.addEventListener('toggle', () => {
+      if (!d.open) return;
+      for (const w of d.querySelectorAll('.widget[data-lazy]')) mountWidget(w);
+    });
+  }
+}
+initMore();
 initTheme();
 initNav();
 initCopy();

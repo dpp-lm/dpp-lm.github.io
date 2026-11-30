@@ -1,5 +1,5 @@
 // Widget "hero": six answers as arrows from the origin of a plane with two named scales; the cycle selects pairs and shows each pair's parallelogram and probabilities.
-import { HERO_TOY, TOY_PROMPT, HERO_AXES } from './toy-hero.js';
+import { TOY, TOY_PROMPT, TOY_AXES } from './toy.js';
 import { length, pairDet, normalizer, indepPairs } from './w-volume-lib.js';
 import { layoutHero } from './w-hero-lib.js';
 
@@ -7,10 +7,11 @@ const NS = 'http://www.w3.org/2000/svg';
 const RAD = Math.PI / 180;
 const FONT = 12;
 const T = 1;
-const INTERVAL = 5000;
+const DWELL = 5000;
+const DWELL_SAME = 2500; // the two wordings of one gift span a thin box, so it stays shorter
 const TWEEN = 900;
 // Alternates two wordings of one gift (small angle) and two different gifts (large angle).
-const SEQUENCE = [[0, 1], [0, 2], [2, 3], [1, 4], [4, 5], [2, 5]];
+const SEQUENCE = [[0, 2], [2, 3], [1, 4], [4, 5], [2, 5], [0, 1]];
 const REDUCED_PAIR = [0, 2];
 const coarse = () => matchMedia('(pointer: coarse)').matches;
 const pct = (x) => (x > 0 && x < 0.0005 ? '<0.1%' : (100 * x).toFixed(1) + '%');
@@ -29,7 +30,7 @@ const h = (tag, cls, text) => {
 };
 
 export function mount(root) {
-  const items = HERO_TOY.map((t) => ({ ...t }));
+  const items = TOY.map((t) => ({ ...t }));
   const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const z = normalizer(items, T);
   const ind = new Map(indepPairs(items).rows.map((r) => [r.i * 10 + r.j, r.prob]));
@@ -50,16 +51,37 @@ export function mount(root) {
   const sD = h('span', 'wh-stat'); sD.append(h('span', 'wh-lab', 'Probability under the DPP'), pD);
   const sI = h('span', 'wh-stat'); sI.append(h('span', 'wh-lab', 'In two independent draws'), pI);
   line.append(names, sD, sI);
-  // Both labels share one grid cell, so the button keeps the width of the longer one.
-  const play = h('button');
+  // Icon button in the plot's corner: bars while running, triangle while paused.
+  const play = h('button', 'wh-play');
   play.type = 'button';
-  const playLab = h('span', 'wh-playlab'), lPause = h('span', null, 'Pause'), lPlay = h('span', null, 'Play');
-  playLab.append(lPause, lPlay);
-  play.append(playLab);
-  const caption = h('p', 'wh-caption fig-note', `Prompt: “${TOY_PROMPT}” A DPP favors sets that span different directions.`);
-  const capline = h('div', 'wh-capline');
-  capline.append(caption, play);
-  root.append(plotBox, line, capline);
+  const lPause = el('svg', { class: 'wh-icon', viewBox: '0 0 12 12', width: 12, height: 12, 'aria-hidden': 'true' });
+  lPause.append(el('rect', { x: 2, y: 1, width: 3, height: 10, rx: 0.5 }), el('rect', { x: 7, y: 1, width: 3, height: 10, rx: 0.5 }));
+  const lPlay = el('svg', { class: 'wh-icon', viewBox: '0 0 12 12', width: 12, height: 12, 'aria-hidden': 'true' });
+  lPlay.append(el('path', { d: 'M3 1.2 L10.5 6 L3 10.8 Z' }));
+  play.append(lPause, lPlay);
+  plotBox.append(play);
+  // Expand icon in the opposite corner: opens the toy-model pop-out when the page has one.
+  const dialog = document.getElementById('toy-dialog');
+  if (dialog) {
+    const expand = h('button', 'wh-expand');
+    expand.type = 'button';
+    expand.setAttribute('aria-label', 'Explore the toy model'); expand.title = 'Explore the toy model';
+    const ic = el('svg', { class: 'wh-icon-s', viewBox: '0 0 12 12', width: 12, height: 12, 'aria-hidden': 'true' });
+    ic.append(el('path', { d: 'M7 1.5 H10.5 V5 M10.5 1.5 L6.5 5.5 M5 10.5 H1.5 V7 M1.5 10.5 L5.5 6.5' }));
+    expand.append(ic);
+    plotBox.append(expand);
+    expand.addEventListener('click', () => {
+      dialog.showModal();
+      dialog.focus({ preventScroll: true });
+      const w = dialog.querySelector('.widget[data-lazy]');
+      if (w && window.mountWidget) window.mountWidget(w);
+    });
+    dialog.addEventListener('close', () => expand.focus({ preventScroll: true }));
+  }
+  const desc = h('p', 'wh-caption wh-desc', 'A DPP favors sets that span different directions.');
+  const prompt = h('p', 'wh-caption wh-prompt', 'Toy model, prompt: ');
+  prompt.append(h('span', 'wh-quote', `“${TOY_PROMPT}”`));
+  root.append(desc, prompt, plotBox, line);
 
   // ---- geometry: one fixed view fits every arrow, label, and pair parallelogram, so only the parallelogram moves
   const state = { sel: [...(reduced() ? REDUCED_PAIR : SEQUENCE[0])], step: 0, userPaused: false, hoverPaused: false, visible: true };
@@ -80,7 +102,7 @@ export function mount(root) {
     widths = items.map((it) => ctx.measureText(it.short).width + 2);
     ctx.font = `400 ${FONT}px ${getComputedStyle(root).fontFamily || 'sans-serif'}`;
     const titleW = {};
-    for (const k of Object.keys(HERO_AXES)) titleW[k] = ctx.measureText(HERO_AXES[k]).width + 2;
+    for (const k of Object.keys(TOY_AXES)) titleW[k] = ctx.measureText(TOY_AXES[k]).width + 2;
     view = layoutHero({ items, T, W, H, labelW: widths, labelH: FONT + 5, titleW, avoidPairs: SEQUENCE });
   }
 
@@ -93,7 +115,7 @@ export function mount(root) {
     svg.append(el('line', { class: 'wh-axis', x1: 0, x2: W, y1: oy, y2: oy }), el('line', { class: 'wh-axis', x1: ox, x2: ox, y1: 0, y2: H }));
     areaEl = el('polygon', { class: 'wh-area' }); svg.append(areaEl);
     for (const [k, tt] of Object.entries(view.titles)) {
-      svg.append(el('text', { class: 'wh-axt', x: tt.x, y: tt.y + tt.h - 4, 'text-anchor': tt.anchor }, HERO_AXES[k]));
+      svg.append(el('text', { class: 'wh-axt', x: tt.x, y: tt.y + tt.h - 4, 'text-anchor': tt.anchor }, TOY_AXES[k]));
     }
     arrows = items.map((it, i) => {
       const g = el('g', { class: 'wh-arrow', tabindex: 0, role: 'button', 'data-i': i, 'aria-label': `${it.short}, probability ${pct(it.p)}` });
@@ -186,7 +208,10 @@ export function mount(root) {
     const paused = reduced() || state.userPaused || state.hoverPaused;
     lPause.classList.toggle('is-off', paused);
     lPlay.classList.toggle('is-off', !paused);
-    if (running()) timer = setTimeout(tick, INTERVAL);
+    const label = paused ? 'Play animation' : 'Pause animation';
+    play.setAttribute('aria-label', label); play.title = label;
+    const [i, j] = state.sel;
+    if (running()) timer = setTimeout(tick, items[i].gift === items[j].gift ? DWELL_SAME : DWELL);
   }
   function tick() {
     state.step = (state.step + 1) % SEQUENCE.length;

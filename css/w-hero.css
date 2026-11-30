@@ -1,5 +1,5 @@
 .widget.w-hero { background: transparent; border: 0; box-shadow: none; padding: 0; max-width: 420px; width: 100%; }
-.w-hero .wh-plot { width: 100%; }
+.w-hero .wh-plot { width: 100%; position: relative; }
 .w-hero .wh-svg { display: block; max-width: 100%; touch-action: manipulation; }
 .w-hero .wh-axis { stroke: var(--line-strong); stroke-width: 1; }
 .w-hero .wh-axt { fill: var(--ink-3); font-family: var(--font); font-size: 12px; paint-order: stroke; stroke: var(--bg); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
@@ -21,9 +21,15 @@
 .w-hero .wh-stat { color: var(--ink-2); display: flex; justify-content: space-between; gap: 1rem; }
 .w-hero .wh-num { font-weight: 600; color: var(--accent); }
 .w-hero .wh-stat:last-child .wh-num { color: var(--m-ancestral); }
-.w-hero .wh-capline { display: flex; align-items: flex-end; gap: 0.75rem; margin-top: 0.5rem; }
-.w-hero .wh-capline .wh-caption { flex: 1; }
-.w-hero .wh-capline button { flex: none; }
-.w-hero .wh-playlab { display: grid; }
-.w-hero .wh-playlab > span { grid-area: 1 / 1; }
-.w-hero .wh-playlab > .is-off { visibility: hidden; }
+.w-hero .wh-desc, .w-hero .wh-prompt { margin: 0; text-wrap: balance; font-style: normal; text-transform: none; letter-spacing: normal; }
+.w-hero .wh-desc { font-family: var(--font-serif); font-size: var(--text); font-weight: 400; line-height: 1.4; color: var(--ink); margin-bottom: 0.15rem; }
+.w-hero .wh-prompt { font-family: var(--font); font-size: var(--text-s); line-height: 1.45; color: var(--ink-2); margin-bottom: 0.5rem; }
+.w-hero .wh-quote { white-space: nowrap; }
+.w-hero .wh-plot button.wh-play { position: absolute; right: 8px; bottom: 8px; width: 28px; height: 28px; min-height: 0; padding: 0; border-radius: 50%; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink-2); }
+.w-hero .wh-plot button.wh-play:hover:not(:disabled) { background: var(--surface-2); }
+.w-hero .wh-plot button.wh-expand { position: absolute; right: 8px; top: 8px; width: 28px; height: 28px; min-height: 0; padding: 0; border-radius: 50%; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink-2); }
+.w-hero .wh-plot button.wh-expand:hover:not(:disabled) { background: var(--surface-2); }
+.w-hero .wh-icon-s { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; display: block; margin: auto; }
+.w-hero .wh-icon { fill: currentColor; display: block; }
+.w-hero .wh-icon.is-off { display: none; }
+@media (pointer: coarse) { .w-hero .wh-plot button.wh-play, .w-hero .wh-plot button.wh-expand { width: 44px; height: 44px; } }
