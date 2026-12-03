@@ -84,7 +84,7 @@ function initCopy() {
 }
 
 function initNav() {
-  const links = [...document.querySelectorAll('.nav-links a')];
+  const links = [...document.querySelectorAll('.nav-links a[href^="#"]')];
   const secs = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
   const bar = document.querySelector('.nav-links');
   let current = null;
